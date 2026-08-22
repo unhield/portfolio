@@ -1,0 +1,154 @@
+---
+import Eyebrow from '../ui/Eyebrow.astro';
+
+const methodologySteps = [
+  {
+    index: '01',
+    step: 'QUESTION',
+    thesis: 'Frame the Decision Boundary',
+    desc: 'Isolate the core strategic, economic, or architectural problem before writing a single query or script.',
+  },
+  {
+    index: '02',
+    step: 'DATA',
+    thesis: 'Audit the Underlying Truth',
+    desc: 'Extract verifiable telemetry, isolate noise from genuine signal, and validate statistical sample integrity.',
+  },
+  {
+    index: '03',
+    step: 'STRUCTURE',
+    thesis: 'Construct Relational Models',
+    desc: 'Transform raw observations into schemas, knowledge graphs, and cohort matrices that machines can calculate.',
+  },
+  {
+    index: '04',
+    step: 'ANALYSIS',
+    thesis: 'Simulate & Infer Dynamics',
+    desc: 'Execute predictive modeling, elasticity evaluation, and causal analysis to uncover systemic patterns.',
+  },
+  {
+    index: '05',
+    step: 'DECISION',
+    thesis: 'Deliver Strategic Clarity',
+    desc: 'Translate analytical output into capital allocation rules, operational interventions, and verifiable engineering action.',
+  },
+];
+---
+
+<section class="approach-section section-lg" aria-label="Analytical Methodology and Systems Approach">
+  <div class="container">
+    <div class="section-head">
+      <Eyebrow index="03" label="METHODOLOGY" />
+      <h2 class="section-title text-display-lg">Systems Thinking in Practice</h2>
+      <p class="section-desc text-body-lg">
+        How complex domain ambiguity is transformed into structured, repeatable decision intelligence.
+      </p>
+    </div>
+
+    <div class="methodology-grid">
+      {
+        methodologySteps.map((item) => (
+          <div class="method-card surface">
+            <div class="method-top">
+              <span class="method-index font-mono">{item.index}</span>
+              <span class="method-step font-mono">{item.step}</span>
+            </div>
+            <h3 class="method-thesis font-display">{item.thesis}</h3>
+            <p class="method-desc text-body-sm">{item.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .approach-section {
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .section-head {
+    margin-bottom: var(--space-12);
+    max-width: 760px;
+  }
+
+  .section-title {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-4);
+  }
+
+  .section-desc {
+    color: var(--color-text-secondary);
+  }
+
+  .methodology-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--space-4);
+  }
+
+  .method-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    position: relative;
+    transition: border-color var(--duration-fast) var(--ease-out),
+                transform var(--duration-fast) var(--ease-out);
+  }
+
+  .method-card:hover {
+    border-color: var(--color-border-strong);
+    transform: translateY(-2px);
+  }
+
+  .method-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .method-index {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+
+  .method-step {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .method-thesis {
+    font-size: var(--text-heading-md);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    line-height: var(--leading-snug);
+  }
+
+  .method-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  /* Responsive Rules */
+  @media (max-width: 1200px) {
+    .methodology-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-4);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .methodology-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+  }
+</style>

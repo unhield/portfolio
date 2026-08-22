@@ -1,0 +1,424 @@
+---
+import Button from '../ui/Button.astro';
+---
+
+<section class="hero-section" aria-label="Introduction">
+  <div class="container hero-container">
+    <div class="hero-grid">
+      <!-- Left Editorial Column -->
+      <div class="hero-left">
+        <div class="hero-greeting font-sans">
+          Hello, I'm Raj Joshi
+        </div>
+
+        <h1 class="hero-title text-display-2xl font-serif">
+          Turning Data<br />
+          into <span class="text-teal">Decisions.</span><br />
+          Driving <span class="text-copper">Impact.</span>
+        </h1>
+
+        <p class="hero-subtext font-sans">
+          I build analytical systems and knowledge infrastructure that transform complex data into measurable business impact.
+        </p>
+
+        <div class="hero-cta-group">
+          <Button href="/work/" variant="primary" size="md">
+            <span>Explore My Work</span>
+            <span aria-hidden="true">&rarr;</span>
+          </Button>
+
+          <Button href="/resume/" variant="secondary" size="md">
+            <span>View Resume</span>
+            <span aria-hidden="true">&darr;</span>
+          </Button>
+        </div>
+
+        <!-- Scroll to discover -->
+        <div class="hero-scroll-indicator font-sans">
+          <span class="scroll-label">SCROLL TO DISCOVER</span>
+          <div class="scroll-mouse" aria-hidden="true">
+            <span class="scroll-dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Data Visualization & Glass Panels Area -->
+      <div class="hero-right" aria-label="Architectural Data Visualization">
+        <div class="data-vis-stage">
+          <!-- Flowing Topographic Contour Curves & Particle Stream SVG -->
+          <svg class="vis-contour-svg" viewBox="0 0 700 550" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="tealWaveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.6"/>
+                <stop offset="50%" stop-color="#14B8A6" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#E29578" stop-opacity="0.7"/>
+              </linearGradient>
+              <linearGradient id="goldStreamGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#D4A373" stop-opacity="0.1"/>
+                <stop offset="40%" stop-color="#E29578" stop-opacity="0.5"/>
+                <stop offset="80%" stop-color="#FAF9F5" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.8"/>
+              </linearGradient>
+              <filter id="glowEffect" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="6" result="blur" />
+                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+              </filter>
+            </defs>
+
+            <!-- Contour Lines -->
+            <path d="M 50 350 Q 200 480 380 340 T 650 200" stroke="#D4A373" stroke-opacity="0.18" stroke-width="1" fill="none"/>
+            <path d="M 80 380 Q 230 500 410 360 T 680 230" stroke="#D4A373" stroke-opacity="0.14" stroke-width="1" fill="none"/>
+            <path d="M 120 410 Q 260 520 440 380 T 700 260" stroke="#D4A373" stroke-opacity="0.12" stroke-width="1" fill="none"/>
+            <path d="M 160 440 Q 290 540 470 400 T 720 290" stroke="#D4A373" stroke-opacity="0.08" stroke-width="1" fill="none"/>
+
+            <!-- Topographic Elevation Rings -->
+            <ellipse cx="250" cy="380" rx="140" ry="60" stroke="#2DD4BF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+            <ellipse cx="260" cy="375" rx="100" ry="40" stroke="#2DD4BF" stroke-opacity="0.3" stroke-width="1"/>
+            <ellipse cx="270" cy="370" rx="60" ry="24" stroke="#E29578" stroke-opacity="0.4" stroke-width="1"/>
+
+            <!-- Main Luminous Particle Stream -->
+            <path
+              d="M 150 450 C 260 420 320 280 480 180 C 580 120 630 160 660 110"
+              stroke="url(#goldStreamGrad)"
+              stroke-width="3.5"
+              filter="url(#glowEffect)"
+              fill="none"
+              class="stream-path"
+            />
+            <path
+              d="M 180 470 C 280 440 340 300 500 200 C 600 140 640 180 680 130"
+              stroke="#2DD4BF"
+              stroke-opacity="0.35"
+              stroke-width="1.5"
+              fill="none"
+            />
+
+            <!-- Ambient Particles -->
+            <circle cx="480" cy="180" r="3.5" fill="#FAF9F5" filter="url(#glowEffect)"/>
+            <circle cx="520" cy="160" r="2" fill="#E29578"/>
+            <circle cx="420" cy="230" r="2.5" fill="#2DD4BF"/>
+            <circle cx="350" cy="300" r="1.5" fill="#D4A373"/>
+            <circle cx="580" cy="130" r="2" fill="#FAF9F5"/>
+            <circle cx="640" cy="115" r="4" fill="#E29578" filter="url(#glowEffect)"/>
+          </svg>
+
+          <!-- Floating Glass Panel 01: INSIGHT -->
+          <div class="glass-panel panel-insight surface-glass animate-float">
+            <div class="panel-header">
+              <span class="p-tag font-sans">INSIGHT</span>
+            </div>
+            <p class="p-text font-sans">Turning raw data into clarity.</p>
+            <div class="mini-chart mini-bars">
+              <span style="height: 40%"></span>
+              <span style="height: 70%"></span>
+              <span style="height: 55%"></span>
+              <span style="height: 90%"></span>
+              <span style="height: 65%"></span>
+              <span style="height: 100%"></span>
+            </div>
+          </div>
+
+          <!-- Floating Glass Panel 02: ANALYSIS -->
+          <div class="glass-panel panel-analysis surface-glass animate-float" style="animation-delay: -2s;">
+            <div class="panel-header">
+              <span class="p-tag font-sans">ANALYSIS</span>
+            </div>
+            <p class="p-text font-sans">Finding patterns that matter.</p>
+            <div class="mini-chart mini-line">
+              <svg viewBox="0 0 80 24" fill="none">
+                <path d="M 2 20 L 18 14 L 34 18 L 48 8 L 62 12 L 78 2" stroke="#E29578" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Floating Glass Panel 03: IMPACT -->
+          <div class="glass-panel panel-impact surface-glass animate-float" style="animation-delay: -3.5s;">
+            <div class="panel-header">
+              <span class="p-tag font-sans">IMPACT</span>
+            </div>
+            <p class="p-text font-sans">Driving decisions that create value.</p>
+            <div class="mini-chart mini-gauge">
+              <svg viewBox="0 0 32 32" class="gauge-svg">
+                <circle cx="16" cy="16" r="12" stroke="rgba(255,255,255,0.1)" stroke-width="3" fill="none"/>
+                <circle cx="16" cy="16" r="12" stroke="#2DD4BF" stroke-width="3" stroke-dasharray="55 100" fill="none"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right Step Indicator Strip -->
+          <div class="core-step-indicator font-sans">
+            <span class="step-num font-mono">03</span>
+            <span class="step-lbl">Core<br />Principles</span>
+            <div class="step-dots" aria-hidden="true">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-section {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-12);
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: var(--space-8);
+    align-items: center;
+    width: 100%;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    z-index: 10;
+  }
+
+  .hero-greeting {
+    font-size: var(--text-body-sm);
+    color: var(--color-accent-teal);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+
+  .hero-title {
+    color: var(--color-text-primary);
+    line-height: 1.15;
+  }
+
+  .hero-subtext {
+    color: var(--color-text-secondary);
+    font-size: var(--text-body-md);
+    line-height: var(--leading-relaxed);
+    max-width: 520px;
+  }
+
+  .hero-cta-group {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    padding-top: var(--space-2);
+  }
+
+  .hero-scroll-indicator {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding-top: var(--space-8);
+  }
+
+  .scroll-label {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+    letter-spacing: 0.08em;
+    font-weight: 600;
+  }
+
+  .scroll-mouse {
+    width: 16px;
+    height: 24px;
+    border-radius: 8px;
+    border: 1.5px solid var(--color-text-dim);
+    display: flex;
+    justify-content: center;
+    padding-top: 4px;
+  }
+
+  .scroll-dot {
+    width: 3px;
+    height: 5px;
+    border-radius: 2px;
+    background-color: var(--color-accent-teal);
+    animation: pulseSlow 2s infinite ease-in-out;
+  }
+
+  /* Right Visual Stage */
+  .hero-right {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .data-vis-stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .vis-contour-svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  /* Floating Glass Panels */
+  .glass-panel {
+    position: absolute;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-xs);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 170px;
+    z-index: 5;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .panel-header {
+    display: flex;
+    align-items: center;
+  }
+
+  .p-tag {
+    font-size: 0.625rem;
+    font-weight: 600;
+    color: var(--color-accent-teal);
+    letter-spacing: 0.06em;
+  }
+
+  .panel-analysis .p-tag {
+    color: var(--color-accent-copper);
+  }
+
+  .panel-impact .p-tag {
+    color: var(--color-accent-teal);
+  }
+
+  .p-text {
+    font-size: 0.75rem;
+    color: var(--color-text-secondary);
+    line-height: 1.3;
+  }
+
+  /* Panel Positioning matching theme-v2.png */
+  .panel-insight {
+    top: 6%;
+    left: 8%;
+  }
+
+  .panel-analysis {
+    top: 36%;
+    right: 8%;
+  }
+
+  .panel-impact {
+    bottom: 8%;
+    right: 28%;
+  }
+
+  /* Mini Charts */
+  .mini-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 18px;
+    margin-top: 4px;
+  }
+
+  .mini-bars span {
+    width: 4px;
+    background-color: var(--color-accent-teal);
+    border-radius: 1px;
+    opacity: 0.8;
+  }
+
+  .mini-line {
+    height: 20px;
+    margin-top: 2px;
+  }
+
+  .mini-line svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .mini-gauge {
+    width: 28px;
+    height: 28px;
+    margin-top: 2px;
+  }
+
+  .gauge-svg {
+    transform: rotate(-90deg);
+  }
+
+  /* Step Indicator */
+  .core-step-indicator {
+    position: absolute;
+    right: -10px;
+    top: 38%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .step-num {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+  }
+
+  .step-lbl {
+    font-size: 0.625rem;
+    color: var(--color-text-dim);
+    text-align: center;
+    line-height: 1.1;
+  }
+
+  .step-dots {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 4px;
+  }
+
+  .step-dots .dot {
+    width: 3px;
+    height: 3px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-text-dim);
+  }
+
+  .step-dots .dot.active {
+    background-color: var(--color-accent-copper);
+    box-shadow: 0 0 6px var(--color-accent-copper);
+  }
+
+  @media (max-width: 1024px) {
+    .hero-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-10);
+    }
+    .hero-right {
+      height: 380px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hero-right {
+      height: 300px;
+    }
+    .glass-panel {
+      padding: var(--space-2) var(--space-3);
+      max-width: 140px;
+    }
+    .panel-insight { top: 2%; left: 0%; }
+    .panel-analysis { top: 28%; right: 0%; }
+    .panel-impact { bottom: 2%; right: 15%; }
+    .core-step-indicator { display: none; }
+  }
+</style>

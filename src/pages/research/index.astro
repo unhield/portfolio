@@ -1,0 +1,325 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TechTag from '../../components/ui/TechTag.astro';
+---
+
+<BaseLayout
+  title="Research & Publications — Empirical Consumer Science & Analytics"
+  description="Peer-reviewed scholarly publications, behavioral decision models, and empirical research by Raj Joshi."
+>
+  <div class="container section">
+    <div class="page-head">
+      <div class="page-eyebrow font-sans">SCHOLARLY PUBLICATIONS &middot; PEER-REVIEWED</div>
+      <h1 class="page-title text-display-xl font-serif">Research &amp; Publications</h1>
+      <p class="page-desc text-body-md font-sans">
+        Bridging consumer decision dynamics, biometric telemetry, and quantitative analytical modeling through formal academic research and peer-reviewed publications.
+      </p>
+    </div>
+
+    <div class="research-catalog-wrapper">
+      <article class="research-paper-card surface-paper" aria-label="Neuromarketing Research Publication">
+        <div class="paper-grid">
+          <div class="paper-main-content">
+            <div class="paper-tag-strip">
+              <span class="paper-badge font-sans">PEER-REVIEWED JOURNAL ARTICLE</span>
+              <span class="paper-date font-sans">Published April 2026</span>
+            </div>
+
+            <h2 class="paper-title text-display-lg font-serif">
+              <a href="/research/neuromarketing/" class="title-link">
+                Impact of Neuromarketing on the Success of Marketing Strategies among Consumers
+              </a>
+            </h2>
+
+            <p class="paper-desc font-sans">
+              An empirical research investigation examining the intersection of subconscious cognitive response, neuro-measurement tools (EEG, eye-tracking, biometric telemetry), and quantitative marketing effectiveness. Analyzes how objective neurological metrics outperform self-reported surveys in predicting consumer choice.
+            </p>
+
+            <div class="paper-biblio-box">
+              <div class="biblio-head font-sans">Canonical Bibliographic Record</div>
+              <div class="biblio-body font-sans">
+                Journal: <strong>Journal of Advance and Future Research (JAAFR)</strong><br />
+                Volume 4, Issue 4, April 2026 &middot; Pages 920–927<br />
+                ISSN: 2984-889X &middot; Paper ID: JAAFR2604115
+              </div>
+            </div>
+
+            <div class="paper-tags">
+              <TechTag label="Neuromarketing" variant="teal" />
+              <TechTag label="Behavioral Economics" variant="copper" />
+              <TechTag label="Decision Science" variant="teal" />
+              <TechTag label="Empirical Statistics" />
+              <TechTag label="Biometric Telemetry" />
+            </div>
+
+            <div class="paper-actions">
+              <a href="/research/neuromarketing/" class="read-dossier-btn font-sans">
+                <span>Read Research Dossier</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a
+                href="https://rjwave.org/jaafr/viewpaperforall.php?paper=JAAFR2604115"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="external-journal-link font-sans"
+              >
+                External Journal Record &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="paper-sidebar-pillars">
+            <h3 class="pillars-title font-sans">Methodological Pillars</h3>
+            
+            <div class="pillar-row">
+              <span class="p-num font-serif">01</span>
+              <div class="p-details">
+                <span class="p-head font-serif">Subconscious Drivers</span>
+                <span class="p-sub font-sans">Quantifying emotional resonance and implicit bias prior to conscious rationalization.</span>
+              </div>
+            </div>
+
+            <div class="pillar-row">
+              <span class="p-num font-serif">02</span>
+              <div class="p-details">
+                <span class="p-head font-serif">Biometric Measurement</span>
+                <span class="p-sub font-sans">Evaluating EEG wave telemetry, eye-tracking heatmaps, and galvanic skin response data.</span>
+              </div>
+            </div>
+
+            <div class="pillar-row">
+              <span class="p-num font-serif">03</span>
+              <div class="p-details">
+                <span class="p-head font-serif">Predictive Strategy</span>
+                <span class="p-sub font-sans">Translating cognitive load metrics into quantitative customer segmentation parameters.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-head {
+    max-width: 820px;
+    margin-bottom: var(--space-12);
+  }
+
+  .page-eyebrow {
+    font-size: 0.75rem;
+    color: var(--color-accent-teal);
+    letter-spacing: 0.08em;
+    font-weight: 600;
+  }
+
+  .page-title {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-4);
+  }
+
+  .page-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  .research-catalog-wrapper {
+    width: 100%;
+  }
+
+  .research-paper-card {
+    background-color: var(--color-paper-bg);
+    color: var(--color-paper-text);
+    border-radius: var(--radius-lg);
+    padding: var(--space-10);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .paper-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+
+  .paper-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+
+  .paper-tag-strip {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .paper-badge {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    color: var(--color-paper-muted);
+    letter-spacing: 0.06em;
+  }
+
+  .paper-date {
+    font-size: 0.75rem;
+    color: var(--color-paper-muted);
+  }
+
+  .title-link {
+    color: var(--color-paper-text);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .title-link:hover {
+    color: #080A0D;
+  }
+
+  .paper-desc {
+    color: var(--color-paper-muted);
+    line-height: var(--leading-relaxed);
+    font-size: var(--text-body-md);
+  }
+
+  .paper-biblio-box {
+    background-color: rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: var(--radius-xs);
+    padding: var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .biblio-head {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    color: #1C1E22;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .biblio-body {
+    font-size: 0.8125rem;
+    color: var(--color-paper-muted);
+    line-height: 1.5;
+  }
+
+  .biblio-body strong {
+    color: #1C1E22;
+  }
+
+  .paper-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .paper-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    padding-top: var(--space-2);
+    flex-wrap: wrap;
+  }
+
+  .read-dossier-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-5);
+    border-radius: var(--radius-full);
+    background-color: #1C1E22;
+    color: #FAF9F5;
+    font-size: var(--text-body-sm);
+    font-weight: 600;
+    text-decoration: none;
+    transition: all var(--duration-fast) var(--ease-out);
+  }
+
+  .read-dossier-btn:hover {
+    background-color: #080A0D;
+    transform: translateY(-1px);
+  }
+
+  .external-journal-link {
+    font-size: var(--text-body-sm);
+    color: var(--color-paper-muted);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .external-journal-link:hover {
+    color: #1C1E22;
+  }
+
+  .paper-sidebar-pillars {
+    background-color: rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .pillars-title {
+    font-size: var(--text-caption);
+    font-weight: 600;
+    color: #1C1E22;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    padding-bottom: var(--space-2);
+  }
+
+  .pillar-row {
+    display: flex;
+    gap: var(--space-3);
+    align-items: flex-start;
+  }
+
+  .p-num {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #1C1E22;
+    flex-shrink: 0;
+  }
+
+  .p-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .p-head {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #1C1E22;
+  }
+
+  .p-sub {
+    font-size: 0.75rem;
+    color: var(--color-paper-muted);
+    line-height: 1.4;
+  }
+
+  @media (max-width: 1024px) {
+    .paper-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    .research-paper-card {
+      padding: var(--space-6);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .research-paper-card {
+      padding: var(--space-5) var(--space-4);
+    }
+  }
+</style>

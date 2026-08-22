@@ -1,0 +1,179 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Button from '../components/ui/Button.astro';
+import TechTag from '../components/ui/TechTag.astro';
+import Badge from '../components/ui/Badge.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  category?: string;
+  status?: string;
+  date?: string;
+  technologies?: string[];
+  githubUrl?: string;
+  liveUrl?: string;
+}
+
+const {
+  title,
+  description,
+  category,
+  status,
+  date,
+  technologies = [],
+  githubUrl,
+  liveUrl,
+} = Astro.props;
+---
+
+<BaseLayout title={title} description={description} ogType="article">
+  <article class="project-article">
+    <header class="project-header container">
+      <div class="project-meta-top">
+        <a href="/work/" class="back-link font-mono">&larr; BACK TO WORK</a>
+        {category && <Badge variant="accent">{category}</Badge>}
+      </div>
+
+      <h1 class="project-title text-display-lg">{title}</h1>
+      <p class="project-lead text-body-lg">{description}</p>
+
+      <div class="project-meta-grid">
+        {status && (
+          <div class="meta-item">
+            <span class="meta-label font-mono">STATUS</span>
+            <span class="meta-value font-mono">{status}</span>
+          </div>
+        )}
+        {date && (
+          <div class="meta-item">
+            <span class="meta-label font-mono">TIMELINE</span>
+            <span class="meta-value font-mono">{date}</span>
+          </div>
+        )}
+        {technologies.length > 0 && (
+          <div class="meta-item tech-item">
+            <span class="meta-label font-mono">CAPABILITIES &amp; STACK</span>
+            <div class="tech-tags">
+              {technologies.map((tech) => (
+                <TechTag label={tech} />
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+
+      {(githubUrl || liveUrl) && (
+        <div class="project-actions">
+          {liveUrl && (
+            <Button href={liveUrl} target="_blank" variant="primary" size="md">
+              Launch System ↗
+            </Button>
+          )}
+          {githubUrl && (
+            <Button href={githubUrl} target="_blank" variant="secondary" size="md">
+              Source Code ↗
+            </Button>
+          )}
+        </div>
+      )}
+    </header>
+
+    <div class="project-content container">
+      <slot />
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .project-article {
+    padding: var(--space-12) 0 var(--space-24) 0;
+  }
+
+  .project-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    border-bottom: 1px solid var(--color-border-subtle);
+    padding-bottom: var(--space-12);
+    margin-bottom: var(--space-12);
+  }
+
+  .project-meta-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+
+  .back-link {
+    font-size: var(--text-caption);
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .back-link:hover {
+    color: var(--color-accent);
+  }
+
+  .project-title {
+    color: var(--color-text-primary);
+  }
+
+  .project-lead {
+    color: var(--color-text-secondary);
+    max-width: var(--container-reading);
+  }
+
+  .project-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: var(--space-6);
+    padding: var(--space-6) 0;
+    border-top: 1px solid var(--color-border-subtle);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .tech-item {
+    grid-column: span 2;
+  }
+
+  @media (max-width: 768px) {
+    .tech-item {
+      grid-column: span 1;
+    }
+  }
+
+  .meta-label {
+    font-size: var(--text-caption);
+    color: var(--color-text-dim);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .meta-value {
+    font-size: var(--text-sm);
+    color: var(--color-text-primary);
+  }
+
+  .tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-1);
+  }
+
+  .project-actions {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    margin-top: var(--space-2);
+  }
+</style>

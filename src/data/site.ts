@@ -1,0 +1,47 @@
+/**
+ * Portfolio v2 — Central Site Identity Configuration
+ */
+
+export interface NavItem {
+  label: string;
+  href: string;
+  isExternal?: boolean;
+}
+
+export interface SiteConfig {
+  name: string;
+  title: string;
+  positioning: string;
+  description: string;
+  url: string;
+  author: string;
+  email: string;
+  location: string;
+  social: {
+    github: string;
+    linkedin: string;
+  };
+  nav: NavItem[];
+}
+
+export const siteConfig: SiteConfig = {
+  name: 'Raj Joshi',
+  title: 'Raj Joshi — Business Analytics · Business Intelligence · Decision Systems · Research',
+  positioning: 'Business Analytics · Business Intelligence · Decision Systems · Research',
+  description: 'Personal portfolio and engineering case studies of Raj Joshi. Specializing in Business Analytics, Business Intelligence, Decision Systems, and Knowledge Infrastructure.',
+  url: 'https://raj.unids.com',
+  author: 'Raj Joshi',
+  email: 'rajjoshi.pu@gmail.com',
+  location: 'Based in Gujarat, India · Open to International Opportunities & Relocation',
+  social: {
+    github: 'https://github.com/unhield',
+    linkedin: 'https://linkedin.com/in/rajjoshi0408',
+  },
+  nav: [
+    { label: 'Work', href: '/work/' },
+    { label: 'Research', href: '/research/' },
+    { label: 'About', href: '/about/' },
+    { label: 'Resume', href: '/resume/' },
+    { label: 'Contact', href: '/contact/' },
+  ],
+} as const;

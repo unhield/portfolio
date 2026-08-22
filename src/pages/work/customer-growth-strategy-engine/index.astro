@@ -1,0 +1,1241 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Eyebrow from '../../../components/ui/Eyebrow.astro';
+import Badge from '../../../components/ui/Badge.astro';
+import Button from '../../../components/ui/Button.astro';
+import Divider from '../../../components/ui/Divider.astro';
+---
+
+<BaseLayout
+  title="Customer Growth Strategy Engine — Case Study"
+  description="An enterprise-grade analytical decision system for customer growth, retention economics, and capital allocation engineered with PostgreSQL, SQL, Python, and Power BI."
+  ogType="article"
+>
+  <article class="case-study-page">
+    <!-- Header / Hero Section -->
+    <header class="cs-hero section">
+      <div class="container cs-hero-container">
+        <div class="cs-breadcrumb">
+          <a href="/work/" class="back-link font-mono">&larr; BACK TO WORK</a>
+          <div class="cs-badges">
+            <Badge variant="accent">DECISION INTELLIGENCE</Badge>
+            <Badge variant="default">FLAGSHIP SYSTEM</Badge>
+          </div>
+        </div>
+
+        <h1 class="cs-title text-display-xl">Customer Growth Strategy Engine</h1>
+
+        <p class="cs-thesis text-body-lg">
+          An enterprise-grade analytical decision system designed to transform fragmented transactional histories, subscription lifecycle events, and customer support interactions into structured retention economics and strategic capital allocation models.
+        </p>
+
+        <!-- Meta Grid -->
+        <div class="cs-meta-grid">
+          <div class="cs-meta-item">
+            <span class="cs-meta-label font-mono">DOMAIN</span>
+            <span class="cs-meta-val font-mono">Customer Analytics &amp; Decision Systems</span>
+          </div>
+          <div class="cs-meta-item">
+            <span class="cs-meta-label font-mono">DATA WAREHOUSE</span>
+            <span class="cs-meta-val font-mono">PostgreSQL Star Schema</span>
+          </div>
+          <div class="cs-meta-item">
+            <span class="cs-meta-label font-mono">ANALYTICS ENGINE</span>
+            <span class="cs-meta-val font-mono">Python &amp; Analytical SQL</span>
+          </div>
+          <div class="cs-meta-item">
+            <span class="cs-meta-label font-mono">EXECUTIVE INTERFACE</span>
+            <span class="cs-meta-val font-mono">Power BI Decision Cockpit</span>
+          </div>
+        </div>
+
+        <div class="cs-actions">
+          <Button href="https://github.com/unhield/Customer_Growth_Strategy_Engine" target="_blank" variant="secondary" size="md">
+            View Source Code &nearr;
+          </Button>
+          <Button href="#decision-intelligence" variant="ghost" size="md">
+            Decision Architecture &darr;
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Architecture Visual Banner -->
+    <section class="cs-banner-section">
+      <div class="container">
+        <div class="cs-banner-frame surface-elevated">
+          <img
+            src="/images/projects/project-customer-growth.jpg"
+            alt="Customer Growth Strategy Engine Architecture and Power BI Executive Decision Cockpit"
+            class="cs-banner-image"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study Body Content -->
+    <div class="container cs-body-container">
+      <div class="cs-body-grid">
+        <!-- Main Case Study Content Column -->
+        <div class="cs-main-content">
+          <!-- 01. Problem & Business Context -->
+          <section class="cs-section" id="business-problem">
+            <Eyebrow index="01" label="THE PROBLEM" />
+            <h2 class="cs-section-title text-heading-xl">The Disconnect Between Reporting and Decision Allocation</h2>
+            <div class="cs-prose text-body-md">
+              <p>
+                In modern enterprise operating environments, customer telemetry is chronically fragmented. Purchase transactions reside in point-of-sale or ecommerce engines, contract terms live in subscription billing systems, customer friction is locked in support ticket queues, and behavioral interactions vanish in clickstream logs.
+              </p>
+              <p>
+                Standard business intelligence tools frequently aggregate this data into descriptive dashboards that answer <em>what happened</em> in the past. However, leadership requires an analytical system that answers strategic, forward-looking decision questions:
+              </p>
+              <ul class="cs-bullet-list font-mono">
+                <li>Which customer cohorts represent the highest concentration of long-term economic value?</li>
+                <li>Which high-value accounts exhibit latent churn risk prior to contract cancellation?</li>
+                <li>Where does proactive retention intervention produce a mathematically positive return on investment?</li>
+                <li>How should limited customer-growth and retention budgets be allocated across segments?</li>
+              </ul>
+            </div>
+          </section>
+
+          <Divider />
+
+          <!-- 02. System Objective & Transformation Pipeline -->
+          <section class="cs-section" id="system-pipeline">
+            <Eyebrow index="02" label="SYSTEM OBJECTIVE" />
+            <h2 class="cs-section-title text-heading-xl">End-to-End Decision Pipeline</h2>
+            <p class="cs-section-desc text-body-md">
+              The engine is architected as an unbroken data-to-decision pipeline that turns multi-domain raw records into verified capital allocation models.
+            </p>
+
+            <div class="pipeline-flow-card surface-inset">
+              <div class="pipeline-step">
+                <span class="step-num font-mono">01</span>
+                <div class="step-info">
+                  <span class="step-title font-display">Raw Telemetry</span>
+                  <span class="step-desc font-mono">Multi-Domain Customer Datasets</span>
+                </div>
+              </div>
+              <span class="pipeline-arrow font-mono" aria-hidden="true">&rarr;</span>
+              
+              <div class="pipeline-step">
+                <span class="step-num font-mono">02</span>
+                <div class="step-info">
+                  <span class="step-title font-display">Staging &amp; ETL</span>
+                  <span class="step-desc font-mono">Validation, Dedup &amp; Cleaning</span>
+                </div>
+              </div>
+              <span class="pipeline-arrow font-mono" aria-hidden="true">&rarr;</span>
+
+              <div class="pipeline-step">
+                <span class="step-num font-mono">03</span>
+                <div class="step-info">
+                  <span class="step-title font-display">Data Warehouse</span>
+                  <span class="step-desc font-mono">PostgreSQL Star Schema</span>
+                </div>
+              </div>
+              <span class="pipeline-arrow font-mono" aria-hidden="true">&rarr;</span>
+
+              <div class="pipeline-step">
+                <span class="step-num font-mono">04</span>
+                <div class="step-info">
+                  <span class="step-title font-display">Analytics Layer</span>
+                  <span class="step-desc font-mono">CLTV, Churn &amp; Segmentation</span>
+                </div>
+              </div>
+              <span class="pipeline-arrow font-mono" aria-hidden="true">&rarr;</span>
+
+              <div class="pipeline-step active">
+                <span class="step-num font-mono">05</span>
+                <div class="step-info">
+                  <span class="step-title font-display">Decision Cockpit</span>
+                  <span class="step-desc font-mono">Capital Allocation Interface</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <Divider />
+
+          <!-- 03. Data Foundation & Canonical Datasets -->
+          <section class="cs-section" id="data-foundation">
+            <Eyebrow index="03" label="DATA FOUNDATION" />
+            <h2 class="cs-section-title text-heading-xl">Multi-Domain Canonical Datasets</h2>
+            <div class="cs-prose text-body-md">
+              <p>
+                To model realistic enterprise customer dynamics, the engine harmonizes four verified customer data domains into a single cohesive analytical foundation:
+              </p>
+            </div>
+
+            <div class="dataset-grid">
+              <div class="dataset-card surface">
+                <span class="dataset-tag font-mono">DOMAIN 01 // COMMERCE</span>
+                <h3 class="dataset-name font-display">Online Retail II</h3>
+                <p class="dataset-desc text-body-sm">
+                  Transactional history containing purchase timestamps, quantities, invoice prices, customer identifiers, and basket line items used for recency, frequency, and monetary (RFM) modeling.
+                </p>
+              </div>
+
+              <div class="dataset-card surface">
+                <span class="dataset-tag font-mono">DOMAIN 02 // SUBSCRIPTION</span>
+                <h3 class="dataset-name font-display">IBM Telco Churn</h3>
+                <p class="dataset-desc text-body-sm">
+                  Contract structures, customer tenure, monthly service charges, payment mechanisms, and churn indicators providing subscription lifecycle signals.
+                </p>
+              </div>
+
+              <div class="dataset-card surface">
+                <span class="dataset-tag font-mono">DOMAIN 03 // SUPPORT FRICTION</span>
+                <h3 class="dataset-name font-display">Customer Support Tickets</h3>
+                <p class="dataset-desc text-body-sm">
+                  Ticket severity classes, resolution turnaround time, agent escalation counts, and customer feedback ratings measuring service friction as a leading churn indicator.
+                </p>
+              </div>
+
+              <div class="dataset-card surface">
+                <span class="dataset-tag font-mono">DOMAIN 04 // BEHAVIOR</span>
+                <h3 class="dataset-name font-display">Ecommerce Events</h3>
+                <p class="dataset-desc text-body-sm">
+                  Digital event logs covering page views, product cart additions, checkout sequences, and drop-off points reflecting behavioral engagement.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <Divider />
+
+          <!-- 04. Data Warehouse Architecture -->
+          <section class="cs-section" id="warehouse-architecture">
+            <Eyebrow index="04" label="DATA WAREHOUSE" />
+            <h2 class="cs-section-title text-heading-xl">Dimensional Star Schema Design</h2>
+            <div class="cs-prose text-body-md">
+              <p>
+                The storage foundation is structured in PostgreSQL as an enterprise dimensional warehouse. Surrogate keys (such as <code class="inline-code">customer_sk</code>) isolate business keys from source system anomalies and support consistent historical tracking.
+              </p>
+            </div>
+
+            <div class="schema-layout surface">
+              <div class="schema-header">
+                <span class="schema-title font-mono">POSTGRESQL // DIMENSIONAL SCHEMA TOPOLOGY</span>
+              </div>
+
+              <div class="schema-grid">
+                <!-- Dimensions -->
+                <div class="schema-col">
+                  <span class="schema-col-header font-mono">DIMENSION TABLES</span>
+                  
+                  <div class="table-card surface-elevated">
+                    <span class="table-name font-mono">dim_customer</span>
+                    <span class="table-pk font-mono">PK: customer_sk</span>
+                    <p class="table-cols text-body-sm">customer_id, country, signup_date, customer_segment, lifetime_tenure_months</p>
+                  </div>
+
+                  <div class="table-card surface-elevated">
+                    <span class="table-name font-mono">dim_subscription</span>
+                    <span class="table-pk font-mono">PK: subscription_sk</span>
+                    <p class="table-cols text-body-sm">contract_type, paperless_billing, payment_method, monthly_charges</p>
+                  </div>
+
+                  <div class="table-card surface-elevated">
+                    <span class="table-name font-mono">dim_date</span>
+                    <span class="table-pk font-mono">PK: date_sk</span>
+                    <p class="table-cols text-body-sm">full_date, year, quarter, month_name, day_of_week, is_weekend</p>
+                  </div>
+
+                  <div class="table-card surface-elevated note-card">
+                    <span class="table-name font-mono">dim_product</span>
+                    <span class="table-note font-mono">[Schema Artifact &middot; Retained Unpopulated]</span>
+                    <p class="table-cols text-body-sm">Intentionally retained in canonical schema without population per project decision.</p>
+                  </div>
+                </div>
+
+                <!-- Facts -->
+                <div class="schema-col">
+                  <span class="schema-col-header font-mono">FACT TABLES</span>
+
+                  <div class="table-card surface-elevated">
+                    <span class="table-name font-mono">fact_transaction</span>
+                    <span class="table-fk font-mono">FK: customer_sk, date_sk</span>
+                    <p class="table-cols text-body-sm">invoice_no, unit_price, quantity, total_amount, discount_amount, margin_net</p>
+                  </div>
+
+                  <div class="table-card surface-elevated">
+                    <span class="table-name font-mono">fact_support</span>
+                    <span class="table-fk font-mono">FK: customer_sk, date_sk</span>
+                    <p class="table-cols text-body-sm">ticket_id, severity_level, resolution_time_hrs, customer_csat_score</p>
+                  </div>
+
+                  <div class="table-card surface-elevated">
+                    <span class="table-name font-mono">fact_usage</span>
+                    <span class="table-fk font-mono">FK: customer_sk, date_sk</span>
+                    <p class="table-cols text-body-sm">session_count, feature_interaction_score, data_usage_gb, churn_flag</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <Divider />
+
+          <!-- 05. Analytics & Decision Capabilities -->
+          <section class="cs-section" id="analytics-capabilities">
+            <Eyebrow index="05" label="ANALYTICS &amp; MODELING" />
+            <h2 class="cs-section-title text-heading-xl">Core Decision Capabilities</h2>
+            <p class="cs-section-desc text-body-md">
+              Five core analytical modules translate raw dimensional records into actionable financial and behavioral leverage:
+            </p>
+
+            <div class="capability-stack">
+              <div class="cap-card surface">
+                <div class="cap-header">
+                  <span class="cap-num font-mono">01 // SEGMENTATION</span>
+                  <span class="cap-question font-mono">&ldquo;What type of customer is this?&rdquo;</span>
+                </div>
+                <h3 class="cap-title font-display">Behavioral &amp; RFM Clustering</h3>
+                <p class="cap-desc text-body-sm">
+                  Segmenting accounts into Champions, Loyalists, At-Risk High Value, and Dormant groups based on empirical purchasing patterns and engagement recency.
+                </p>
+              </div>
+
+              <div class="cap-card surface">
+                <div class="cap-header">
+                  <span class="cap-num font-mono">02 // CHURN RISK</span>
+                  <span class="cap-question font-mono">&ldquo;How likely is the relationship to deteriorate?&rdquo;</span>
+                </div>
+                <h3 class="cap-title font-display">Predictive Churn Hazard Modeling</h3>
+                <p class="cap-desc text-body-sm">
+                  Evaluating support friction, payment irregularities, and contract tenure to calculate probabilistic churn likelihood before explicit account termination.
+                </p>
+              </div>
+
+              <div class="cap-card surface">
+                <div class="cap-header">
+                  <span class="cap-num font-mono">03 // CLTV</span>
+                  <span class="cap-question font-mono">&ldquo;What is the true economic value of the relationship?&rdquo;</span>
+                </div>
+                <h3 class="cap-title font-display">Customer Lifetime Value Projections</h3>
+                <p class="cap-desc text-body-sm">
+                  Multi-period cash flow estimation incorporating historical purchase margins, retention hazard rates, and gross margin multipliers.
+                </p>
+              </div>
+
+              <div class="cap-card surface">
+                <div class="cap-header">
+                  <span class="cap-num font-mono">04 // RETENTION ECONOMICS</span>
+                  <span class="cap-question font-mono">&ldquo;Where does intervention create the strongest economic case?&rdquo;</span>
+                </div>
+                <h3 class="cap-title font-display">Intervention Cost vs. Margin Salvage</h3>
+                <p class="cap-desc text-body-sm">
+                  Determining the breakeven retention incentive spend per customer based on margin preservation versus unrecoverable sunk costs.
+                </p>
+              </div>
+
+              <div class="cap-card surface">
+                <div class="cap-header">
+                  <span class="cap-num font-mono">05 // CAPITAL ALLOCATION</span>
+                  <span class="cap-question font-mono">&ldquo;Where should limited customer-growth resources be deployed?&rdquo;</span>
+                </div>
+                <h3 class="cap-title font-display">Optimal Budget &amp; Resource Prioritization</h3>
+                <p class="cap-desc text-body-sm">
+                  Directing customer success and marketing capital toward high-CLTV at-risk accounts while avoiding wasted budget on structurally unprofitable cohorts.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <Divider />
+
+          <!-- 06. Decision Intelligence Paradigm -->
+          <section class="cs-section" id="decision-intelligence">
+            <Eyebrow index="06" label="DECISION INTELLIGENCE" />
+            <h2 class="cs-section-title text-heading-xl">From Descriptive Analytics to Actionable Capital Allocation</h2>
+            <div class="cs-prose text-body-md">
+              <p>
+                The fundamental contribution of this engine is bridging the divide between passive analytical observation and active decision strategy:
+              </p>
+            </div>
+
+            <div class="paradigm-comparison-grid">
+              <div class="paradigm-card surface">
+                <span class="paradigm-badge font-mono">TRADITIONAL REPORTING</span>
+                <h3 class="paradigm-title font-display">Descriptive &amp; Diagnostic</h3>
+                <ul class="paradigm-list font-mono">
+                  <li>&ldquo;Churn rate increased 2.4% last month.&rdquo;</li>
+                  <li>&ldquo;Average order value is $84.20.&rdquo;</li>
+                  <li>&ldquo;Customer support volume rose by 14%.&rdquo;</li>
+                </ul>
+                <p class="paradigm-summary text-body-sm">Explains history without recommending tactical or capital action.</p>
+              </div>
+
+              <div class="paradigm-card surface-elevated active-paradigm">
+                <span class="paradigm-badge badge-accent font-mono">DECISION INTELLIGENCE</span>
+                <h3 class="paradigm-title font-display">Economic &amp; Prescriptive</h3>
+                <ul class="paradigm-list font-mono">
+                  <li>&ldquo;Deploy Tier-1 outreach to 342 at-risk accounts with CLTV &gt; $2,400.&rdquo;</li>
+                  <li>&ldquo;Cap retention discount at $180 to preserve net operating margin.&rdquo;</li>
+                  <li>&ldquo;Reallocate $45k growth capital from Low-Value to High-Elasticity Cohorts.&rdquo;</li>
+                </ul>
+                <p class="paradigm-summary text-body-sm">Delivers prioritized capital deployment and proactive intervention rules.</p>
+              </div>
+            </div>
+          </section>
+
+          <Divider />
+
+          <!-- 07. Power BI Executive Cockpit -->
+          <section class="cs-section" id="executive-experience">
+            <Eyebrow index="07" label="EXECUTIVE COCKPIT" />
+            <h2 class="cs-section-title text-heading-xl">Power BI Decision Interface</h2>
+            <div class="cs-prose text-body-md">
+              <p>
+                Rather than treating Power BI as the entire project, the reporting layer acts as the executive cockpit sitting atop the warehouse and analytical modeling pipeline. The interface is organized into six purpose-built decision views:
+              </p>
+            </div>
+
+            <div class="cockpit-views-grid">
+              <div class="view-card surface">
+                <span class="view-index font-mono">PAGE 01</span>
+                <h3 class="view-name font-display">Executive Overview</h3>
+                <p class="view-desc text-body-sm">High-level telemetry on net customer growth, aggregate portfolio CLTV, and churn exposure.</p>
+              </div>
+
+              <div class="view-card surface">
+                <span class="view-index font-mono">PAGE 02</span>
+                <h3 class="view-name font-display">Customer Segmentation</h3>
+                <p class="view-desc text-body-sm">Interactive behavioral RFM clusters and account value distribution matrices.</p>
+              </div>
+
+              <div class="view-card surface">
+                <span class="view-index font-mono">PAGE 03</span>
+                <h3 class="view-name font-display">Churn Risk Assessment</h3>
+                <p class="view-desc text-body-sm">Probabilistic risk scoring, leading friction indicators, and account tenure tracking.</p>
+              </div>
+
+              <div class="view-card surface">
+                <span class="view-index font-mono">PAGE 04</span>
+                <h3 class="view-name font-display">Capital Allocation Engine</h3>
+                <p class="view-desc text-body-sm">Optimal retention budget distribution based on CLTV salvage versus outreach cost.</p>
+              </div>
+
+              <div class="view-card surface">
+                <span class="view-index font-mono">PAGE 05</span>
+                <h3 class="view-name font-display">Geographic Retention Strategy</h3>
+                <p class="view-desc text-body-sm">Regional churn concentration and territory-specific retention economics.</p>
+              </div>
+
+              <div class="view-card surface">
+                <span class="view-index font-mono">PAGE 06</span>
+                <h3 class="view-name font-display">Executive Decision Intelligence</h3>
+                <p class="view-desc text-body-sm">Prescriptive scenario simulations and multi-cohort capital intervention rules.</p>
+              </div>
+            </div>
+          </section>
+
+          <Divider />
+
+          <!-- 08. Technical Specifications -->
+          <section class="cs-section" id="tech-specs">
+            <Eyebrow index="08" label="TECHNICAL SPECIFICATIONS" />
+            <h2 class="cs-section-title text-heading-xl">Architecture &amp; Technology Stack</h2>
+
+            <div class="specs-grid surface">
+              <div class="spec-row">
+                <span class="spec-label font-mono">DATABASE ENGINE</span>
+                <span class="spec-val font-mono">PostgreSQL (Relational &amp; Dimensional Data Warehouse)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label font-mono">QUERY &amp; ETL LOGIC</span>
+                <span class="spec-val font-mono">Analytical SQL (CTEs, Window Functions, DDL/DML Staging Pipelines)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label font-mono">DATA SCIENCE STACK</span>
+                <span class="spec-val font-mono">Python, Pandas, NumPy, Scikit-learn, Jupyter Analytics</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label font-mono">DECISION INTERFACE</span>
+                <span class="spec-val font-mono">Power BI (DAX Measures, Data Modeling, 6-Page Cockpit)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label font-mono">REPOSITORY</span>
+                <span class="spec-val font-mono">
+                  <a href="https://github.com/unhield/Customer_Growth_Strategy_Engine" target="_blank" rel="noopener noreferrer" class="spec-link">
+                    github.com/unhield/Customer_Growth_Strategy_Engine &nearr;
+                  </a>
+                </span>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Sticky Sidebar Navigation / Overview -->
+        <aside class="cs-sidebar">
+          <div class="sidebar-card surface">
+            <span class="sidebar-header font-mono">NAVIGATION // CONTENTS</span>
+            <ul class="sidebar-nav">
+              <li><a href="#business-problem" class="sidebar-link">01. The Problem</a></li>
+              <li><a href="#system-pipeline" class="sidebar-link">02. System Objective</a></li>
+              <li><a href="#data-foundation" class="sidebar-link">03. Data Foundation</a></li>
+              <li><a href="#warehouse-architecture" class="sidebar-link">04. Data Warehouse</a></li>
+              <li><a href="#analytics-capabilities" class="sidebar-link">05. Analytics &amp; Modeling</a></li>
+              <li><a href="#decision-intelligence" class="sidebar-link">06. Decision Intelligence</a></li>
+              <li><a href="#executive-experience" class="sidebar-link">07. Power BI Cockpit</a></li>
+              <li><a href="#tech-specs" class="sidebar-link">08. Technical Specs</a></li>
+            </ul>
+
+            <div class="sidebar-footer">
+              <span class="sidebar-subhead font-mono">SOURCE ACCESS</span>
+              <Button href="https://github.com/unhield/Customer_Growth_Strategy_Engine" target="_blank" variant="mono" size="sm" fullWidth={true}>
+                Repository &nearr;
+              </Button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Case Study Bottom Navigation -->
+    <footer class="cs-footer-nav section">
+      <div class="container">
+        <div class="cs-nav-box surface-elevated">
+          <div class="cs-nav-prev">
+            <span class="cs-nav-sub font-mono">INDEX</span>
+            <a href="/work/" class="cs-nav-link font-display">&larr; Back to Selected Work</a>
+          </div>
+          <div class="cs-nav-next">
+            <span class="cs-nav-sub font-mono">NEXT SYSTEM // 02</span>
+            <a href="/work/limoxel/" class="cs-nav-link font-display">Limoxel &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </article>
+</BaseLayout>
+
+<style>
+  .case-study-page {
+    padding-bottom: var(--space-16);
+  }
+
+  /* Hero Section */
+  .cs-hero {
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .cs-hero-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .cs-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+  }
+
+  .back-link {
+    font-size: var(--text-caption);
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .back-link:hover {
+    color: var(--color-accent);
+  }
+
+  .cs-badges {
+    display: flex;
+    gap: var(--space-2);
+  }
+
+  .cs-title {
+    color: var(--color-text-primary);
+    line-height: var(--leading-tight);
+  }
+
+  .cs-thesis {
+    color: var(--color-text-secondary);
+    max-width: 820px;
+    line-height: var(--leading-relaxed);
+  }
+
+  .cs-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+    padding: var(--space-6) 0;
+    border-top: 1px solid var(--color-border-subtle);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .cs-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .cs-meta-label {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .cs-meta-val {
+    font-size: var(--text-caption);
+    color: var(--color-text-primary);
+    font-weight: 500;
+  }
+
+  .cs-actions {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    padding-top: var(--space-2);
+  }
+
+  /* Banner Frame */
+  .cs-banner-section {
+    padding: var(--space-10) 0 var(--space-12) 0;
+  }
+
+  .cs-banner-frame {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+  }
+
+  .cs-banner-image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Main Body Grid */
+  .cs-body-container {
+    padding-top: var(--space-8);
+  }
+
+  .cs-body-grid {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: var(--space-12);
+    align-items: start;
+  }
+
+  .cs-main-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cs-section {
+    padding: var(--space-6) 0;
+  }
+
+  .cs-section-title {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-4);
+    color: var(--color-text-primary);
+    line-height: var(--leading-snug);
+  }
+
+  .cs-section-desc {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-6);
+  }
+
+  .cs-prose {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  .cs-prose p {
+    color: var(--color-text-secondary);
+  }
+
+  .cs-bullet-list {
+    list-style: none;
+    margin: var(--space-4) 0;
+    padding: var(--space-4) var(--space-6);
+    background-color: var(--color-surface);
+    border-left: 2px solid var(--color-accent);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    font-size: var(--text-body-sm);
+    color: var(--color-text-primary);
+  }
+
+  .inline-code {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+    background-color: var(--color-surface-elevated);
+    border: 1px solid var(--color-border);
+    padding: 2px 5px;
+    border-radius: var(--radius-xs);
+    color: var(--color-accent);
+  }
+
+  /* Pipeline Flow */
+  .pipeline-flow-card {
+    background-color: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    overflow-x: auto;
+  }
+
+  .pipeline-step {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 130px;
+  }
+
+  .step-num {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+  }
+
+  .pipeline-step.active .step-num {
+    color: var(--color-accent);
+  }
+
+  .step-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .step-title {
+    font-size: var(--text-body-sm);
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  .pipeline-step.active .step-title {
+    color: var(--color-accent);
+  }
+
+  .step-desc {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+  }
+
+  .pipeline-arrow {
+    color: var(--color-text-dim);
+    font-size: var(--text-sm);
+  }
+
+  /* Dataset Grid */
+  .dataset-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+  }
+
+  .dataset-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .dataset-tag {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .dataset-name {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .dataset-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+  }
+
+  /* Schema Topology */
+  .schema-layout {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .schema-header {
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--color-border-subtle);
+    margin-bottom: var(--space-6);
+  }
+
+  .schema-title {
+    font-size: var(--text-caption);
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .schema-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+  }
+
+  .schema-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .schema-col-header {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-widest);
+  }
+
+  .table-card {
+    background-color: var(--color-surface-elevated);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    padding: var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .table-name {
+    font-size: var(--text-caption);
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  .table-pk {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+  }
+
+  .table-fk {
+    font-size: 0.6875rem;
+    color: #3B82F6;
+  }
+
+  .table-cols {
+    font-size: var(--text-caption);
+    color: var(--color-text-secondary);
+    line-height: 1.4;
+  }
+
+  .note-card {
+    border-style: dashed;
+    background-color: var(--color-surface-inset);
+  }
+
+  .table-note {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+  }
+
+  /* Capability Stack */
+  .capability-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+  }
+
+  .cap-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .cap-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+  }
+
+  .cap-num {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .cap-question {
+    font-size: var(--text-caption);
+    color: var(--color-text-muted);
+  }
+
+  .cap-title {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .cap-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  /* Paradigm Comparison */
+  .paradigm-comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .paradigm-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .active-paradigm {
+    border-color: var(--color-accent-border);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .paradigm-badge {
+    font-size: 0.6875rem;
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-text-muted);
+  }
+
+  .badge-accent {
+    color: var(--color-accent);
+  }
+
+  .paradigm-title {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .paradigm-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    font-size: var(--text-caption);
+    color: var(--color-text-secondary);
+    line-height: 1.4;
+  }
+
+  .paradigm-summary {
+    color: var(--color-text-muted);
+    font-size: var(--text-caption);
+    border-top: 1px solid var(--color-border-subtle);
+    padding-top: var(--space-3);
+  }
+
+  /* Cockpit Views Grid */
+  .cockpit-views-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+  }
+
+  .view-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .view-index {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .view-name {
+    font-size: var(--text-body-md);
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  .view-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+  }
+
+  /* Technical Specs Table */
+  .specs-grid {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    margin-top: var(--space-6);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .spec-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: var(--space-4);
+    padding: var(--space-4) var(--space-6);
+    border-bottom: 1px solid var(--color-border-subtle);
+    align-items: center;
+  }
+
+  .spec-row:last-child {
+    border-bottom: none;
+  }
+
+  .spec-label {
+    font-size: var(--text-caption);
+    color: var(--color-text-dim);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .spec-val {
+    font-size: var(--text-caption);
+    color: var(--color-text-primary);
+  }
+
+  .spec-link {
+    color: var(--color-accent);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .spec-link:hover {
+    text-decoration: underline;
+  }
+
+  /* Sidebar */
+  .cs-sidebar {
+    position: sticky;
+    top: calc(var(--header-height, 64px) + var(--space-4));
+    align-self: flex-start;
+    max-height: calc(100vh - var(--header-height, 64px) - var(--space-8));
+    overflow-y: auto;
+  }
+
+  .sidebar-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+
+  .sidebar-header {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .sidebar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .sidebar-link {
+    font-size: var(--text-caption);
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+    display: block;
+    padding: 2px 0;
+  }
+
+  .sidebar-link:hover {
+    color: var(--color-accent);
+  }
+
+  .sidebar-footer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .sidebar-subhead {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  /* Footer Navigation */
+  .cs-footer-nav {
+    border-top: 1px solid var(--color-border-subtle);
+    padding-top: var(--space-12);
+  }
+
+  .cs-nav-box {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-6);
+    flex-wrap: wrap;
+  }
+
+  .cs-nav-prev,
+  .cs-nav-next {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .cs-nav-next {
+    text-align: right;
+  }
+
+  .cs-nav-sub {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .cs-nav-link {
+    font-size: var(--text-heading-lg);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .cs-nav-link:hover {
+    color: var(--color-accent);
+  }
+
+  /* Responsive Rules */
+  @media (max-width: 1024px) {
+    .cs-body-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    .cs-sidebar {
+      display: none;
+    }
+    .cs-meta-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .cockpit-views-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .cs-hero {
+      padding-top: var(--space-10);
+      padding-bottom: var(--space-10);
+    }
+    .cs-meta-grid {
+      gap: var(--space-3);
+      padding: var(--space-4) 0;
+    }
+    .pipeline-flow-card {
+      flex-direction: column;
+      align-items: stretch;
+      gap: var(--space-3);
+      overflow-x: visible;
+      padding: var(--space-4);
+    }
+    .pipeline-step {
+      min-width: 0;
+      width: 100%;
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xs);
+      padding: var(--space-3) var(--space-4);
+      box-sizing: border-box;
+    }
+    .pipeline-arrow {
+      transform: rotate(90deg);
+      align-self: center;
+      margin: -2px 0;
+    }
+    .schema-diagram {
+      padding: var(--space-4);
+    }
+    .dataset-grid,
+    .schema-grid,
+    .paradigm-comparison-grid,
+    .cockpit-views-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+    .schema-col {
+      min-width: 0;
+      width: 100%;
+    }
+    .table-card {
+      min-width: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .table-cols {
+      word-break: break-word;
+    }
+    .spec-row {
+      grid-template-columns: 1fr;
+      gap: var(--space-1);
+      padding: var(--space-3) var(--space-4);
+    }
+    .cs-nav-box {
+      padding: var(--space-5);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .cs-meta-grid {
+      grid-template-columns: 1fr;
+    }
+    .cs-actions {
+      flex-direction: column;
+      width: 100%;
+    }
+    .cs-actions :global(.cinematic-btn) {
+      width: 100%;
+    }
+  }
+</style>

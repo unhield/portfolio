@@ -1,0 +1,88 @@
+---
+interface Props {
+  variant?: 'default' | 'teal' | 'copper' | 'gold' | 'accent' | 'amber' | 'success' | 'muted';
+  size?: 'sm' | 'md';
+  dot?: boolean;
+  class?: string;
+}
+
+const {
+  variant = 'default',
+  size = 'md',
+  dot = false,
+  class: className = '',
+} = Astro.props;
+
+const resolvedVariant =
+  variant === 'accent' ? 'teal' :
+  variant === 'amber' ? 'copper' :
+  variant === 'success' ? 'teal' :
+  variant;
+---
+
+<span class={`cinematic-badge badge-${resolvedVariant} badge-${size} ${className}`}>
+  {dot && <span class="badge-dot" aria-hidden="true" />}
+  <slot />
+</span>
+
+<style>
+  .cinematic-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: var(--radius-xs);
+    white-space: nowrap;
+    box-sizing: border-box;
+  }
+
+  .badge-sm {
+    padding: 2px 6px;
+    font-size: 0.625rem;
+  }
+
+  .badge-md {
+    padding: 3px 8px;
+  }
+
+  .badge-default {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--color-border-medium);
+    color: var(--color-text-secondary);
+  }
+
+  .badge-teal {
+    background-color: var(--color-accent-teal-subtle);
+    border: 1px solid var(--color-accent-teal-border);
+    color: var(--color-accent-teal);
+  }
+
+  .badge-copper {
+    background-color: var(--color-accent-copper-subtle);
+    border: 1px solid var(--color-accent-copper-border);
+    color: var(--color-accent-copper);
+  }
+
+  .badge-gold {
+    background-color: var(--color-accent-gold-subtle);
+    border: 1px solid rgba(212, 163, 115, 0.3);
+    color: var(--color-accent-gold);
+  }
+
+  .badge-muted {
+    background-color: transparent;
+    color: var(--color-text-muted);
+  }
+
+  .badge-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: var(--radius-full);
+    background-color: currentColor;
+  }
+</style>

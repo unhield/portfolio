@@ -1,0 +1,55 @@
+---
+interface Props {
+  index?: string;
+  label: string;
+  variant?: 'teal' | 'copper' | 'gold' | 'accent' | 'amber' | 'default';
+  class?: string;
+}
+
+const {
+  index,
+  label,
+  variant = 'teal',
+  class: className = '',
+} = Astro.props;
+
+const resolvedVariant =
+  variant === 'accent' ? 'teal' :
+  variant === 'amber' ? 'copper' :
+  variant;
+---
+
+<div class={`cinematic-eyebrow eyebrow-${resolvedVariant} ${className}`}>
+  {index && <span class="eyebrow-idx font-mono">{index} &middot;</span>}
+  <span class="eyebrow-text font-sans">{label}</span>
+</div>
+
+<style>
+  .cinematic-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .eyebrow-idx {
+    color: var(--color-text-muted);
+    font-size: 0.7rem;
+  }
+
+  .eyebrow-teal .eyebrow-text {
+    color: var(--color-accent-teal);
+  }
+
+  .eyebrow-copper .eyebrow-text {
+    color: var(--color-accent-copper);
+  }
+
+  .eyebrow-default .eyebrow-text {
+    color: var(--color-text-muted);
+  }
+</style>

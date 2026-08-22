@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="100%" height="100%">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="lx-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1218" />
+      <stop offset="50%" stop-color="#0A0D12" />
+      <stop offset="100%" stop-color="#080A0D" />
+    </linearGradient>
+
+    <linearGradient id="lx-card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141A23" />
+      <stop offset="100%" stop-color="#0E1218" />
+    </linearGradient>
+
+    <linearGradient id="lx-core-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E29578" />
+      <stop offset="100%" stop-color="#D4A373" />
+    </linearGradient>
+
+    <linearGradient id="lx-teal-badge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="lx-glow-copper" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="lx-glow-teal" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Base Canvas -->
+  <rect width="900" height="500" rx="12" fill="url(#lx-bg-grad)" stroke="#1F2633" stroke-width="1.5" />
+  
+  <!-- Subtle Architecture Grid -->
+  <g stroke="#18202C" stroke-width="1" stroke-dasharray="3 6" opacity="0.5">
+    <line x1="30" y1="120" x2="870" y2="120" />
+    <line x1="30" y1="260" x2="870" y2="260" />
+    <line x1="30" y1="400" x2="870" y2="400" />
+    
+    <line x1="300" y1="60" x2="300" y2="440" />
+    <line x1="600" y1="60" x2="600" y2="440" />
+  </g>
+
+  <!-- Window Header Bar -->
+  <g transform="translate(24, 20)">
+    <!-- Traffic lights -->
+    <circle cx="6" cy="12" r="5" fill="#EF4444" opacity="0.8" />
+    <circle cx="22" cy="12" r="5" fill="#F59E0B" opacity="0.8" />
+    <circle cx="38" cy="12" r="5" fill="#10B981" opacity="0.8" />
+
+    <!-- Header title -->
+    <text x="60" y="16" fill="#94A3B8" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">
+      LIMOXEL &middot; ENGINEERING KNOWLEDGE INFRASTRUCTURE (EKI)
+    </text>
+
+    <!-- Badge -->
+    <rect x="710" y="2" width="130" height="20" rx="4" fill="rgba(226, 149, 120, 0.12)" stroke="rgba(226, 149, 120, 0.3)" stroke-width="1" />
+    <circle cx="722" cy="12" r="3" fill="#E29578" />
+    <text x="732" y="15.5" fill="#E29578" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" letter-spacing="0.5">
+      GRAPH ENGINE V2
+    </text>
+  </g>
+
+  <line x1="24" y1="52" x2="876" y2="52" stroke="#1F2633" stroke-width="1" />
+
+  <!-- STAGE 01: Ingestion & Polyglot AST Discovery -->
+  <g transform="translate(30, 72)">
+    <rect width="260" height="350" rx="8" fill="url(#lx-card-grad)" stroke="#1F2633" stroke-width="1" />
+    
+    <text x="20" y="32" fill="#E29578" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" letter-spacing="1">
+      01 // INGESTION
+    </text>
+    <text x="20" y="60" fill="#F5F3EB" font-family="Newsreader, serif" font-size="22" font-weight="500">
+      Repo Discovery
+    </text>
+    <text x="20" y="80" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10">
+      Multi-language AST &amp; Dependency extraction
+    </text>
+
+    <!-- Sub-tier Box 1: AST Parser -->
+    <g transform="translate(16, 100)">
+      <rect width="228" height="64" rx="6" fill="#0B0E13" stroke="#1F2633" stroke-width="1" />
+      <text x="14" y="24" fill="#F5F3EB" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">
+        AST Parser
+      </text>
+      <text x="14" y="44" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">
+        Polyglot Lexical Extraction
+      </text>
+      <circle cx="210" cy="20" r="3.5" fill="#2DD4BF" />
+    </g>
+
+    <!-- Sub-tier Box 2: Module Graph -->
+    <g transform="translate(16, 176)">
+      <rect width="228" height="64" rx="6" fill="#0B0E13" stroke="#1F2633" stroke-width="1" />
+      <text x="14" y="24" fill="#F5F3EB" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">
+        Module Graph
+      </text>
+      <text x="14" y="44" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">
+        Import &amp; Call Tree Invariants
+      </text>
+    </g>
+
+    <!-- Sub-tier Box 3: Symbol Resolver -->
+    <g transform="translate(16, 252)">
+      <rect width="228" height="64" rx="6" fill="#0B0E13" stroke="#1F2633" stroke-width="1" />
+      <text x="14" y="24" fill="#F5F3EB" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">
+        Symbol Resolver
+      </text>
+      <text x="14" y="44" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">
+        Type Constraints &amp; Bounds
+      </text>
+    </g>
+  </g>
+
+  <!-- Connective Flow 1 -> 2 -->
+  <g stroke="#E29578" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.8">
+    <line x1="290" y1="240" x2="330" y2="240" />
+    <polygon points="328,236 336,240 328,244" fill="#E29578" />
+  </g>
+
+  <!-- STAGE 02: Canonical Knowledge Graph (Central Node Architecture) -->
+  <g transform="translate(330, 72)">
+    <rect width="240" height="350" rx="8" fill="url(#lx-card-grad)" stroke="#1F2633" stroke-width="1" />
+    
+    <text x="20" y="32" fill="#E29578" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" letter-spacing="1">
+      02 // CANONICAL KNOWLEDGE
+    </text>
+    <text x="20" y="60" fill="#F5F3EB" font-family="Newsreader, serif" font-size="22" font-weight="500">
+      Knowledge Graph
+    </text>
+
+    <!-- Graph Visual Stage -->
+    <g transform="translate(120, 185)">
+      <!-- Edge lines from CORE to sub-nodes -->
+      <line x1="0" y1="0" x2="-65" y2="75" stroke="#E29578" stroke-width="1.5" opacity="0.6" />
+      <line x1="0" y1="0" x2="0" y2="100" stroke="#E29578" stroke-width="1.5" opacity="0.6" />
+      <line x1="0" y1="0" x2="65" y2="75" stroke="#E29578" stroke-width="1.5" opacity="0.6" />
+
+      <!-- Sub-node 1: ONT (Ontology) -->
+      <g transform="translate(-65, 75)">
+        <circle cx="0" cy="0" r="22" fill="#0B0E13" stroke="#E29578" stroke-width="1.5" />
+        <text x="0" y="4" fill="#F5F3EB" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" text-anchor="middle">
+          ONT
+        </text>
+      </g>
+
+      <!-- Sub-node 2: DEP (Dependencies) -->
+      <g transform="translate(0, 100)">
+        <circle cx="0" cy="0" r="22" fill="#0B0E13" stroke="#E29578" stroke-width="1.5" />
+        <text x="0" y="4" fill="#F5F3EB" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" text-anchor="middle">
+          DEP
+        </text>
+      </g>
+
+      <!-- Sub-node 3: SPEC (Specifications) -->
+      <g transform="translate(65, 75)">
+        <circle cx="0" cy="0" r="22" fill="#0B0E13" stroke="#E29578" stroke-width="1.5" />
+        <text x="0" y="4" fill="#F5F3EB" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" text-anchor="middle">
+          SPEC
+        </text>
+      </g>
+
+      <!-- CENTRAL CORE NODE -->
+      <circle cx="0" cy="0" r="42" fill="rgba(226, 149, 120, 0.15)" filter="url(#lx-glow-copper)" />
+      <circle cx="0" cy="0" r="32" fill="#0E1218" stroke="url(#lx-core-glow)" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="26" fill="none" stroke="#E29578" stroke-width="1" stroke-dasharray="2 3" />
+      <text x="0" y="5" fill="#F5F3EB" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">
+        CORE
+      </text>
+    </g>
+  </g>
+
+  <!-- Connective Flow 2 -> 3 -->
+  <g stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.8">
+    <line x1="570" y1="240" x2="610" y2="240" />
+    <polygon points="608,236 616,240 608,244" fill="#2DD4BF" />
+  </g>
+
+  <!-- STAGE 03: Verified Inference & Co-Consumption -->
+  <g transform="translate(610, 72)">
+    <rect width="260" height="350" rx="8" fill="url(#lx-card-grad)" stroke="#1F2633" stroke-width="1" />
+    
+    <text x="20" y="32" fill="#2DD4BF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" letter-spacing="1">
+      03 // REASONING
+    </text>
+    <text x="20" y="60" fill="#F5F3EB" font-family="Newsreader, serif" font-size="22" font-weight="500">
+      Verified Inference
+    </text>
+    <text x="20" y="80" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="10">
+      Deterministic queries for Engineers &amp; AI Agents
+    </text>
+
+    <!-- Consumer 1: Machine Consumer -->
+    <g transform="translate(16, 100)">
+      <rect width="228" height="64" rx="6" fill="#0B0E13" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1" />
+      <text x="14" y="24" fill="#F5F3EB" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">
+        Machine Consumer
+      </text>
+      <text x="14" y="44" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">
+        Deterministic AI Context
+      </text>
+      <circle cx="210" cy="22" r="4" fill="#2DD4BF" filter="url(#lx-glow-teal)" />
+    </g>
+
+    <!-- Consumer 2: Human Engineer -->
+    <g transform="translate(16, 176)">
+      <rect width="228" height="64" rx="6" fill="#0B0E13" stroke="#1F2633" stroke-width="1" />
+      <text x="14" y="24" fill="#F5F3EB" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">
+        Human Engineer
+      </text>
+      <text x="14" y="44" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">
+        Architectural Clarity &amp; Maps
+      </text>
+      <circle cx="210" cy="22" r="4" fill="#E29578" />
+    </g>
+
+    <!-- Metric: Zero Hallucination Guarantee -->
+    <g transform="translate(16, 252)">
+      <rect width="228" height="64" rx="6" fill="#0B0E13" stroke="#1F2633" stroke-width="1" />
+      <text x="14" y="24" fill="#2DD4BF" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">
+        Zero Hallucination
+      </text>
+      <text x="14" y="44" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">
+        Grounded Structural Graph
+      </text>
+    </g>
+  </g>
+
+  <!-- Footer Telemetry Strip -->
+  <g transform="translate(30, 442)">
+    <rect width="840" height="38" rx="6" fill="rgba(20, 26, 35, 0.6)" stroke="#1F2633" stroke-width="1" />
+    <text x="20" y="23" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9">
+      RUNTIME: <tspan fill="#F5F3EB">GO PLATFORM</tspan> &middot; TOPOLOGY: <tspan fill="#E29578">AST KNOWLEDGE GRAPH</tspan> &middot; INTERFACE: <tspan fill="#2DD4BF">DETERMINISTIC SEMANTICS</tspan>
+    </text>
+    <text x="730" y="23" fill="#E29578" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">
+      &bull; GRAPH ONLINE
+    </text>
+  </g>
+</svg>

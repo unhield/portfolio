@@ -1,0 +1,559 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/ui/Eyebrow.astro';
+import Button from '../../components/ui/Button.astro';
+import Divider from '../../components/ui/Divider.astro';
+import { siteConfig } from '../../data/site';
+---
+
+<BaseLayout
+  title="Contact — Professional Engagement &amp; Direct Channels"
+  description="Direct communication channels and professional engagement pathways for Raj Joshi (Business Analytics, Decision Intelligence, and Systems)."
+>
+  <div class="contact-page">
+    <!-- Header Section -->
+    <header class="contact-hero section">
+      <div class="container">
+        <div class="contact-hero-grid">
+          <div class="hero-main">
+            <Eyebrow index="ENGAGEMENT" label="DIRECT ACCESS" />
+            <h1 class="hero-headline text-display-xl">Initiate Direct Contact</h1>
+            <p class="hero-lead text-body-lg">
+              This portfolio represents engineered analytical systems, empirical research, and open-source infrastructure. For professional opportunities, analytical research, or technical collaboration, direct communication channels are listed below.
+            </p>
+          </div>
+
+          <!-- Primary Email Action Card -->
+          <div class="primary-contact-card surface-elevated">
+            <span class="card-tag font-mono">PRIMARY DIRECT CHANNEL</span>
+            <div class="email-display">
+              <span class="email-label font-mono">DIRECT INBOX</span>
+              <a href={`mailto:${siteConfig.email}`} class="email-address font-mono" aria-label={`Send email to ${siteConfig.email}`}>
+                {siteConfig.email}
+              </a>
+            </div>
+            <p class="email-desc text-body-sm">
+              Direct inbox for career discussions, analytical problem-solving, and research inquiries.
+            </p>
+            <div class="card-action">
+              <Button href={`mailto:${siteConfig.email}`} variant="primary" size="md" fullWidth={true}>
+                Send Email &rarr;
+              </Button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <div class="container contact-content-container">
+      <!-- 01. Professional Channels -->
+      <section class="contact-section" id="channels">
+        <Eyebrow index="01" label="CHANNELS" />
+        <h2 class="section-title text-heading-xl">Verified Professional Networks</h2>
+        <p class="section-desc text-body-md">
+          Direct, verified communication and code repository channels:
+        </p>
+
+        <div class="channels-grid">
+          <!-- Channel 1: Email -->
+          <div class="channel-card surface">
+            <div class="channel-header">
+              <span class="ch-badge font-mono text-accent">PRIMARY // ASYNCHRONOUS</span>
+              <span class="ch-type font-mono">DIRECT INBOX</span>
+            </div>
+            <h3 class="ch-title font-display">Email Communication</h3>
+            <p class="ch-desc text-body-sm">
+              Preferred channel for in-depth professional inquiries, role discussions, and research exchanges.
+            </p>
+            <div class="ch-link-wrap">
+              <a href={`mailto:${siteConfig.email}`} class="ch-link font-mono" aria-label={`Send email to ${siteConfig.email}`}>
+                {siteConfig.email} &nearr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Channel 2: LinkedIn -->
+          <div class="channel-card surface">
+            <div class="channel-header">
+              <span class="ch-badge font-mono">NETWORK // CAREER</span>
+              <span class="ch-type font-mono">PROFESSIONAL PROFILE</span>
+            </div>
+            <h3 class="ch-title font-display">LinkedIn</h3>
+            <p class="ch-desc text-body-sm">
+              Professional history, verified academic credentials, and institutional connections.
+            </p>
+            <div class="ch-link-wrap">
+              <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="ch-link font-mono" aria-label="Open Raj Joshi LinkedIn profile">
+                linkedin.com/in/rajjoshi0408 &nearr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Channel 3: GitHub -->
+          <div class="channel-card surface">
+            <div class="channel-header">
+              <span class="ch-badge font-mono">CODE // SYSTEMS</span>
+              <span class="ch-type font-mono">OPEN SOURCE REPOSITORIES</span>
+            </div>
+            <h3 class="ch-title font-display">GitHub</h3>
+            <p class="ch-desc text-body-sm">
+              Source code repositories, SQL/PostgreSQL warehouse models, and Go platform architectures.
+            </p>
+            <div class="ch-link-wrap">
+              <a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="ch-link font-mono" aria-label="Open Raj Joshi GitHub profile">
+                github.com/unhield &nearr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 02. What to Contact About -->
+      <section class="contact-section" id="engagement-framework">
+        <Eyebrow index="02" label="ENGAGEMENT FRAMEWORK" />
+        <h2 class="section-title text-heading-xl">Relevant Conversation Tracks</h2>
+        <p class="section-desc text-body-md">
+          Conversations are most productive around the following areas of work:
+        </p>
+
+        <div class="tracks-grid">
+          <div class="track-card surface">
+            <span class="track-num font-mono">01 // CAREER OPPORTUNITIES</span>
+            <h3 class="track-title font-display">Business Analytics &amp; Decision Systems</h3>
+            <p class="track-desc text-body-sm">
+              Discussion regarding professional opportunities in Business Analytics, Business Intelligence, Revenue Strategy, Churn Analytics, and Data-Driven Decision Systems.
+            </p>
+          </div>
+
+          <div class="track-card surface">
+            <span class="track-num font-mono">02 // RESEARCH &amp; EMPIRICAL STUDY</span>
+            <h3 class="track-title font-display">Consumer Behavior &amp; Neuromarketing</h3>
+            <p class="track-desc text-body-sm">
+              Inquiries regarding published neuromarketing research, quantitative methodology, cognitive response analysis, and data-driven marketing effectiveness.
+            </p>
+          </div>
+
+          <div class="track-card surface">
+            <span class="track-num font-mono">03 // TECHNICAL SYSTEMS</span>
+            <h3 class="track-title font-display">Engineering Knowledge Infrastructure</h3>
+            <p class="track-desc text-body-sm">
+              Discussions concerning repository discovery, canonical AST parsing, knowledge graphs, and structured context infrastructure for humans and AI.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 03. Evidence Routing -->
+      <section class="contact-section" id="evidence-routing">
+        <Eyebrow index="03" label="EVIDENCE ROUTING" />
+        <h2 class="section-title text-heading-xl">Explore Verified Work</h2>
+        <p class="section-desc text-body-md">
+          Direct navigation to the core systems and evidence across this portfolio:
+        </p>
+
+        <div class="evidence-grid">
+          <a href="/work/customer-growth-strategy-engine/" class="evidence-card surface-elevated">
+            <div class="ev-top">
+              <span class="ev-tag font-mono">DECISION INTELLIGENCE</span>
+              <span class="ev-arrow font-mono">&rarr;</span>
+            </div>
+            <h3 class="ev-heading font-display">Customer Growth Strategy Engine</h3>
+            <p class="ev-text text-body-sm">PostgreSQL warehouse, Python CLTV modeling, churn risk elasticity, and Power BI cockpit.</p>
+          </a>
+
+          <a href="/work/limoxel/" class="evidence-card surface-elevated">
+            <div class="ev-top">
+              <span class="ev-tag font-mono">KNOWLEDGE INFRASTRUCTURE</span>
+              <span class="ev-arrow font-mono">&rarr;</span>
+            </div>
+            <h3 class="ev-heading font-display">Limoxel (EKI)</h3>
+            <p class="ev-text text-body-sm">Modular Go platform, AST parsing pipelines, repository discovery, and canonical code graphs.</p>
+          </a>
+
+          <a href="/research/neuromarketing/" class="evidence-card surface-elevated">
+            <div class="ev-top">
+              <span class="ev-tag font-mono">PUBLISHED RESEARCH</span>
+              <span class="ev-arrow font-mono">&rarr;</span>
+            </div>
+            <h3 class="ev-heading font-display">Consumer Neuromarketing Study</h3>
+            <p class="ev-text text-body-sm">Peer-reviewed empirical investigation published in JAAFR (ISSN: 2984-889X), 2026.</p>
+          </a>
+
+          <a href="/resume/" class="evidence-card surface-elevated">
+            <div class="ev-top">
+              <span class="ev-tag font-mono">CREDENTIALS</span>
+              <span class="ev-arrow font-mono">&rarr;</span>
+            </div>
+            <h3 class="ev-heading font-display">Résumé &amp; Academic Timeline</h3>
+            <p class="ev-text text-body-sm">Full academic history, global certifications (Google, McKinsey), and contest achievements.</p>
+          </a>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 04. Restrained Closing CTA -->
+      <section class="contact-section closing-section" id="closing">
+        <div class="closing-box surface">
+          <div class="closing-content">
+            <span class="closing-eyebrow font-mono">04 // NEXT STEP</span>
+            <h2 class="closing-title text-display-md">Start with the work.</h2>
+            <p class="closing-desc text-body-md">
+              Review the engineered systems and research, or reach out directly via email to begin a conversation.
+            </p>
+          </div>
+          <div class="closing-actions">
+            <Button href={`mailto:${siteConfig.email}`} variant="primary" size="lg">
+              Send Email &rarr;
+            </Button>
+            <Button href="/work/" variant="secondary" size="lg">
+              Explore Selected Work &nearr;
+            </Button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .contact-page {
+    padding-bottom: var(--space-20);
+  }
+
+  /* Hero Section */
+  .contact-hero {
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .contact-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: var(--space-12);
+    align-items: start;
+  }
+
+  .hero-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .hero-headline {
+    color: var(--color-text-primary);
+    line-height: var(--leading-tight);
+  }
+
+  .hero-lead {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    max-width: 620px;
+  }
+
+  /* Primary Contact Card */
+  .primary-contact-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .card-tag {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .email-display {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .email-label {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .email-address {
+    font-size: var(--text-body-md);
+    color: var(--color-text-primary);
+    text-decoration: none;
+    font-weight: 500;
+    word-break: break-all;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .email-address:hover {
+    color: var(--color-accent);
+  }
+
+  .email-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+  }
+
+  .card-action {
+    padding-top: var(--space-2);
+  }
+
+  /* Main Body Sections */
+  .contact-content-container {
+    padding-top: var(--space-10);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .contact-section {
+    padding: var(--space-8) 0;
+  }
+
+  .section-title {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-4);
+    color: var(--color-text-primary);
+  }
+
+  .section-desc {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-6);
+    max-width: 680px;
+  }
+
+  /* Channels Grid */
+  .channels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .channel-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    transition: border-color var(--duration-fast) var(--ease-out);
+  }
+
+  .channel-card:hover {
+    border-color: var(--color-border-strong);
+  }
+
+  .channel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+  }
+
+  .ch-badge {
+    font-size: 0.6875rem;
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-text-muted);
+  }
+
+  .ch-type {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+  }
+
+  .ch-title {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .ch-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+  }
+
+  .ch-link-wrap {
+    margin-top: auto;
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .ch-link {
+    font-size: var(--text-caption);
+    color: var(--color-accent);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+    display: inline-block;
+  }
+
+  .ch-link:hover {
+    text-decoration: underline;
+  }
+
+  /* Tracks Grid */
+  .tracks-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .track-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .track-num {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .track-title {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .track-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+  }
+
+  /* Evidence Grid */
+  .evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .evidence-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    text-decoration: none;
+    transition: border-color var(--duration-fast) var(--ease-out),
+                transform var(--duration-fast) var(--ease-out);
+  }
+
+  .evidence-card:hover {
+    border-color: var(--color-border-strong);
+    transform: translateY(-2px);
+  }
+
+  .ev-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .ev-tag {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .ev-arrow {
+    font-size: var(--text-body-sm);
+    color: var(--color-text-muted);
+    transition: transform var(--duration-fast) var(--ease-out),
+                color var(--duration-fast) var(--ease-out);
+  }
+
+  .evidence-card:hover .ev-arrow {
+    color: var(--color-accent);
+    transform: translateX(3px);
+  }
+
+  .ev-heading {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .ev-text {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+  }
+
+  /* Closing Box */
+  .closing-box {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-10);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-8);
+    flex-wrap: wrap;
+  }
+
+  .closing-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    max-width: 580px;
+  }
+
+  .closing-eyebrow {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .closing-title {
+    color: var(--color-text-primary);
+  }
+
+  .closing-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  .closing-actions {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+  }
+
+  /* Responsive Rules */
+  @media (max-width: 1024px) {
+    .contact-hero-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    .channels-grid,
+    .tracks-grid,
+    .evidence-grid {
+      grid-template-columns: 1fr;
+    }
+    .closing-box {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-6);
+      padding: var(--space-6);
+    }
+  }
+</style>

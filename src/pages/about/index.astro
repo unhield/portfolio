@@ -1,0 +1,790 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Eyebrow from '../../components/ui/Eyebrow.astro';
+import Badge from '../../components/ui/Badge.astro';
+import Button from '../../components/ui/Button.astro';
+import Divider from '../../components/ui/Divider.astro';
+---
+
+<BaseLayout
+  title="About — Professional Identity &amp; Analytical Philosophy"
+  description="Professional identity, analytical systems philosophy, capabilities, education, and published research of Raj Joshi."
+>
+  <div class="about-page">
+    <!-- Header Section: Professional Identity -->
+    <header class="about-hero section">
+      <div class="container">
+        <div class="about-hero-grid">
+          <div class="hero-main">
+            <Eyebrow index="PROFILE" label="PROFESSIONAL IDENTITY" />
+            <h1 class="hero-name text-display-xl">Raj Joshi</h1>
+            <p class="hero-title text-heading-md font-mono">
+              Business Analytics &middot; Business Intelligence &middot; Decision Systems
+            </p>
+            <p class="hero-bio text-body-lg">
+              MBA in Business Analytics with international academic exposure in Malaysia, published empirical research in consumer neuromarketing, and an engineering-oriented approach to building decision intelligence platforms.
+            </p>
+            <div class="hero-actions">
+              <Button href="mailto:rajjoshi.pu@gmail.com" variant="primary" size="md">
+                Get in touch &rarr;
+              </Button>
+              <Button href="/work/" variant="secondary" size="md">
+                View Selected Systems &nearr;
+              </Button>
+            </div>
+          </div>
+
+          <div class="hero-meta-card surface-elevated">
+            <span class="card-label font-mono">CORE PROFILE TELEMETRY</span>
+            <div class="meta-rows">
+              <div class="meta-row">
+                <span class="m-label font-mono">LOCATION</span>
+                <span class="m-val font-mono">Based in Gujarat, India &middot; Open to International Opportunities &amp; Relocation</span>
+              </div>
+              <div class="meta-row">
+                <span class="m-label font-mono">ACADEMIC FOUNDATION</span>
+                <span class="m-val font-mono">MBA in Business Analytics (2026)</span>
+              </div>
+              <div class="meta-row">
+                <span class="m-label font-mono">INTERNATIONAL EXPOSURE</span>
+                <span class="m-val font-mono">INTI International Univ (Malaysia)</span>
+              </div>
+              <div class="meta-row">
+                <span class="m-label font-mono">PUBLISHED RESEARCH</span>
+                <span class="m-val font-mono">JAAFR (ISSN: 2984-889X), 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <div class="container about-content-container">
+      <!-- 01. Working Thesis -->
+      <section class="about-section" id="working-thesis">
+        <Eyebrow index="01" label="WORKING THESIS" />
+        <h2 class="section-title text-heading-xl">Analytics Beyond Descriptive Dashboards</h2>
+        <div class="prose-block text-body-md">
+          <p>
+            The prevailing approach to business intelligence often stops at descriptive aggregation—producing colorful charts that report <em>what happened</em> in the past without explaining underlying mechanisms or modeling tactical responses.
+          </p>
+          <p>
+            My work is organized around an engineering-oriented thesis: analytics should be architected as structured decision systems. Every model, data warehouse, and quantitative analysis must connect raw signals to causal understanding, quantified risk, and prescriptive resource allocation.
+          </p>
+        </div>
+
+        <div class="unifying-thread surface-inset">
+          <span class="thread-title font-mono">THE UNIFYING PARADIGM ACROSS ANALYTICAL &amp; SYSTEMS WORK</span>
+          <div class="thread-steps">
+            <div class="thread-step">
+              <span class="t-num font-mono">01</span>
+              <span class="t-label font-display">Structured Thinking</span>
+              <span class="t-sub font-mono">Problem Formulation</span>
+            </div>
+            <span class="t-arrow font-mono" aria-hidden="true">&rarr;</span>
+
+            <div class="thread-step">
+              <span class="t-num font-mono">02</span>
+              <span class="t-label font-display">Analytical Systems</span>
+              <span class="t-sub font-mono">Data Warehousing &amp; Models</span>
+            </div>
+            <span class="t-arrow font-mono" aria-hidden="true">&rarr;</span>
+
+            <div class="thread-step">
+              <span class="t-num font-mono">03</span>
+              <span class="t-label font-display">Empirical Evidence</span>
+              <span class="t-sub font-mono">Statistical Validation</span>
+            </div>
+            <span class="t-arrow font-mono" aria-hidden="true">&rarr;</span>
+
+            <div class="thread-step active">
+              <span class="t-num font-mono">04</span>
+              <span class="t-label font-display">Decision Making</span>
+              <span class="t-sub font-mono">Capital &amp; Action Allocation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 02. Curated Capabilities -->
+      <section class="about-section" id="capabilities">
+        <Eyebrow index="02" label="CAPABILITIES" />
+        <h2 class="section-title text-heading-xl">Core Technical &amp; Analytical Competencies</h2>
+        <p class="section-lead text-body-md">
+          Structured capabilities developed through rigorous graduate analytics coursework, empirical research, and production system design:
+        </p>
+
+        <div class="capabilities-grid">
+          <div class="cap-column surface">
+            <span class="cap-cat font-mono">01 // DECISION &amp; BUSINESS ANALYTICS</span>
+            <ul class="cap-items font-mono">
+              <li>Customer Churn Risk Modeling &amp; Hazard Rates</li>
+              <li>Customer Lifetime Value (CLTV) Projections</li>
+              <li>Cohort Retention Economics &amp; Margin Salvage</li>
+              <li>Customer Capital Allocation Modeling</li>
+              <li>Executive KPI Trees &amp; Metric Frameworks</li>
+            </ul>
+          </div>
+
+          <div class="cap-column surface">
+            <span class="cap-cat font-mono">02 // DATA ENGINEERING &amp; BI</span>
+            <ul class="cap-items font-mono">
+              <li>PostgreSQL Relational &amp; Dimensional Warehousing</li>
+              <li>Star &amp; Snowflake Schema Architecture</li>
+              <li>Analytical SQL (CTEs, Window Functions, DDL/DML)</li>
+              <li>Power BI Executive Cockpits &amp; DAX Modeling</li>
+              <li>ETL Staging Pipelines &amp; Data Normalization</li>
+            </ul>
+          </div>
+
+          <div class="cap-column surface">
+            <span class="cap-cat font-mono">03 // QUANTITATIVE ANALYSIS &amp; ML</span>
+            <ul class="cap-items font-mono">
+              <li>Python (Pandas, NumPy, Scikit-learn)</li>
+              <li>Exploratory Data Analysis (EDA) &amp; Feature Eng</li>
+              <li>Predictive Classification &amp; Regression Models</li>
+              <li>R &amp; Statistical Decision Modeling</li>
+              <li>Jupyter Analytical Environments</li>
+            </ul>
+          </div>
+
+          <div class="cap-column surface">
+            <span class="cap-cat font-mono">04 // SYSTEMS &amp; KNOWLEDGE INFRA</span>
+            <ul class="cap-items font-mono">
+              <li>Go Language Platform &amp; Subsystem Architecture</li>
+              <li>Abstract Syntax Tree (AST) &amp; Code Parsing</li>
+              <li>Deterministic Knowledge Graph Representation</li>
+              <li>Modular Component Lifecycle &amp; Registry Design</li>
+              <li>Human + AI Reasoning Context Optimization</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 03. Education & Global Perspective -->
+      <section class="about-section" id="education">
+        <Eyebrow index="03" label="EDUCATION" />
+        <h2 class="section-title text-heading-xl">Academic Foundation &amp; International Exposure</h2>
+
+        <div class="education-stack">
+          <!-- Item 1: MBA -->
+          <div class="edu-card surface">
+            <div class="edu-header">
+              <div>
+                <span class="edu-period font-mono">2024 &mdash; 2026 (GRADUATED 2026)</span>
+                <h3 class="edu-degree font-display">Master of Business Administration (MBA) &mdash; Business Analytics</h3>
+              </div>
+              <span class="edu-location font-mono">Vadodara, Gujarat, India</span>
+            </div>
+            <p class="edu-inst font-mono">Parul University</p>
+            <p class="edu-desc text-body-sm">
+              Specialized in business intelligence systems, predictive analytics, decision modeling, database management, and revenue strategy. Developed applied projects analyzing customer churn, cohort profitability, and enterprise data models.
+            </p>
+          </div>
+
+          <!-- Item 2: Semester Exchange -->
+          <div class="edu-card surface-elevated edu-intl">
+            <div class="edu-header">
+              <div>
+                <span class="edu-period font-mono text-accent">2025 &middot; INTERNATIONAL SEMESTER EXCHANGE</span>
+                <h3 class="edu-degree font-display">International Semester Exchange (MBA)</h3>
+              </div>
+              <span class="edu-location font-mono">Nilai, Malaysia</span>
+            </div>
+            <p class="edu-inst font-mono">INTI International University</p>
+            <p class="edu-desc text-body-sm">
+              International academic exchange semester focused on global business environments, cross-cultural management, and international strategic administration.
+            </p>
+          </div>
+
+          <!-- Item 3: BBA -->
+          <div class="edu-card surface">
+            <div class="edu-header">
+              <div>
+                <span class="edu-period font-mono">2021 &mdash; 2024</span>
+                <h3 class="edu-degree font-display">Bachelor of Business Administration (BBA)</h3>
+              </div>
+              <span class="edu-location font-mono">Rajkot, Gujarat, India</span>
+            </div>
+            <p class="edu-inst font-mono">Shree R. P. Bhalodia College (Saurashtra University)</p>
+            <p class="edu-desc text-body-sm">
+              Undergraduate foundation in corporate management, financial accounting, principles of management, business communication, and quantitative business fundamentals.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 04. Published Research -->
+      <section class="about-section" id="research">
+        <Eyebrow index="04" label="PUBLISHED RESEARCH" />
+        <h2 class="section-title text-heading-xl">Peer-Reviewed Empirical Investigation</h2>
+
+        <div class="pub-card surface-elevated">
+          <div class="pub-meta-top">
+            <Badge variant="accent">PUBLISHED PAPER</Badge>
+            <span class="pub-date font-mono">2026</span>
+          </div>
+
+          <h3 class="pub-title font-display">
+            Impact of Neuromarketing on the Success of Marketing Strategies among Consumers
+          </h3>
+
+          <p class="pub-journal font-mono">
+            Authors: Raj Joshi, Hiral Parmar &middot; Journal of Advance and Future Research (JAAFR) &middot; ISSN: 2984-889X &middot; Vol. 4, Issue 4, April 2026, pp. 920–927
+          </p>
+
+          <p class="pub-abstract text-body-md">
+            Conducted empirical mixed-method research analyzing the intersection of neuromarketing techniques, cognitive consumer responses, ethical transparency, and commercial brand trust across 150 respondents. Evaluated how neuro-cognitive insights influence purchase decisions and established the vital role of transparent communication in sustainable customer relationships.
+          </p>
+
+          <div class="pub-footer">
+            <Button href="/research/neuromarketing/" variant="secondary" size="sm">
+              Read Research Overview &rarr;
+            </Button>
+            <Button href="https://rjwave.org/jaafr/viewpaperforall.php?paper=JAAFR2604115" target="_blank" variant="ghost" size="sm">
+              View Journal Paper &nearr;
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 05. Certifications & Applied Competitions -->
+      <section class="about-section" id="certifications">
+        <Eyebrow index="05" label="CONTINUOUS DEVELOPMENT" />
+        <h2 class="section-title text-heading-xl">Verified Certifications &amp; Applied Competitions</h2>
+
+        <div class="dev-grid">
+          <!-- Certifications Column -->
+          <div class="dev-col">
+            <span class="dev-col-title font-mono">GLOBAL CERTIFICATIONS</span>
+            <div class="cert-list">
+              <div class="cert-item surface">
+                <span class="cert-name font-display">Google Advanced Data Analytics</span>
+                <span class="cert-issuer font-mono">Coursera &middot; 2024</span>
+              </div>
+              <div class="cert-item surface">
+                <span class="cert-name font-display">Google Business Intelligence</span>
+                <span class="cert-issuer font-mono">Coursera &middot; 2023</span>
+              </div>
+              <div class="cert-item surface">
+                <span class="cert-name font-display">McKinsey Forward Program</span>
+                <span class="cert-issuer font-mono">McKinsey.org &middot; 2024</span>
+              </div>
+              <div class="cert-item surface">
+                <span class="cert-name font-display">Data Analysis &amp; Scientific Computing with Python</span>
+                <span class="cert-issuer font-mono">freeCodeCamp &middot; 2024</span>
+              </div>
+              <div class="cert-item surface">
+                <span class="cert-name font-display">Engineer AI Agents with ADK</span>
+                <span class="cert-issuer font-mono">Google / ADK &middot; 2025</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Applied Competitions Column -->
+          <div class="dev-col">
+            <span class="dev-col-title font-mono">APPLIED PROBLEM SOLVING &amp; CONTESTS</span>
+            <div class="cert-list">
+              <div class="cert-item surface">
+                <span class="cert-name font-display">International Quant Championship 2026</span>
+                <span class="cert-detail font-mono">Top 20 Qualifier Teams Globally &middot; Quantitative modeling &amp; financial algorithms</span>
+              </div>
+              <div class="cert-item surface">
+                <span class="cert-name font-display">Vadodara Hackathon 5.0 (2025)</span>
+                <span class="cert-detail font-mono">Top 45 Teams &middot; Applied decision-support and data analytics under competition constraints</span>
+              </div>
+              <div class="cert-item surface">
+                <span class="cert-name font-display">Google GenAI Academy APAC Edition</span>
+                <span class="cert-detail font-mono">APAC Regional Cohort &middot; Generative systems, agent workflows, and structured prompting</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      <!-- 06. Selected Evidence & Direction -->
+      <section class="about-section" id="direction">
+        <Eyebrow index="06" label="FORWARD DIRECTION" />
+        <h2 class="section-title text-heading-xl">Systems, Intelligence &amp; Rigor</h2>
+        <div class="prose-block text-body-md">
+          <p>
+            My immediate focus is on architecting serious, production-grade business analytics systems and engineering knowledge infrastructure. Rather than accumulating tools for their own sake, I seek to apply rigorous quantitative methods, clean architectural design, and deep domain intelligence to solve meaningful economic and engineering problems.
+          </p>
+        </div>
+
+        <div class="evidence-link-box surface-elevated">
+          <div class="ev-item">
+            <span class="ev-tag font-mono">EVIDENCE // SYSTEM 01</span>
+            <h4 class="ev-title font-display">Customer Growth Strategy Engine</h4>
+            <p class="ev-desc text-body-sm">PostgreSQL warehouse, Python analytics, CLTV modeling, and Power BI decision cockpit.</p>
+            <a href="/work/customer-growth-strategy-engine/" class="ev-link font-mono">Explore case study &rarr;</a>
+          </div>
+
+          <div class="ev-item">
+            <span class="ev-tag font-mono">EVIDENCE // SYSTEM 02</span>
+            <h4 class="ev-title font-display">Limoxel (EKI)</h4>
+            <p class="ev-desc text-body-sm">Modular Go platform, AST parsing, repository discovery, and canonical knowledge graphs.</p>
+            <a href="/work/limoxel/" class="ev-link font-mono">Explore infrastructure &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .about-page {
+    padding-bottom: var(--space-20);
+  }
+
+  /* Hero Section */
+  .about-hero {
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .about-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: var(--space-12);
+    align-items: start;
+  }
+
+  .hero-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .hero-name {
+    color: var(--color-text-primary);
+    line-height: var(--leading-tight);
+  }
+
+  .hero-title {
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+    font-size: var(--text-body-md);
+  }
+
+  .hero-bio {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    max-width: 680px;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    padding-top: var(--space-2);
+  }
+
+  /* Meta Card */
+  .hero-meta-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .card-label {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .meta-rows {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .meta-row {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .m-label {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .m-val {
+    font-size: var(--text-caption);
+    color: var(--color-text-primary);
+    font-weight: 500;
+  }
+
+  /* Main Body Sections */
+  .about-content-container {
+    padding-top: var(--space-10);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about-section {
+    padding: var(--space-8) 0;
+  }
+
+  .section-title {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-4);
+    color: var(--color-text-primary);
+  }
+
+  .section-lead {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-6);
+    max-width: 720px;
+  }
+
+  .prose-block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    max-width: 780px;
+  }
+
+  .prose-block p {
+    color: var(--color-text-secondary);
+  }
+
+  /* Unifying Thread Card */
+  .unifying-thread {
+    background-color: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    margin-top: var(--space-8);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .thread-title {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .thread-steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    overflow-x: auto;
+  }
+
+  .thread-step {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 140px;
+  }
+
+  .t-num {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+  }
+
+  .thread-step.active .t-num {
+    color: var(--color-accent);
+  }
+
+  .t-label {
+    font-size: var(--text-body-sm);
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  .thread-step.active .t-label {
+    color: var(--color-accent);
+  }
+
+  .t-sub {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+  }
+
+  .t-arrow {
+    color: var(--color-text-dim);
+    font-size: var(--text-sm);
+  }
+
+  /* Capabilities Grid */
+  .capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .cap-column {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .cap-cat {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .cap-items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    font-size: var(--text-caption);
+    color: var(--color-text-secondary);
+    line-height: 1.4;
+  }
+
+  /* Education Stack */
+  .education-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+  }
+
+  .edu-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .edu-intl {
+    border-color: var(--color-accent-border);
+  }
+
+  .edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+  }
+
+  .edu-period {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wider);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .edu-location {
+    font-size: var(--text-caption);
+    color: var(--color-text-dim);
+  }
+
+  .edu-degree {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .edu-inst {
+    font-size: var(--text-caption);
+    color: var(--color-text-muted);
+  }
+
+  .edu-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+    margin-top: var(--space-1);
+  }
+
+  /* Published Research Card */
+  .pub-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-8);
+    margin-top: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .pub-meta-top {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .pub-date {
+    font-size: var(--text-caption);
+    color: var(--color-text-dim);
+  }
+
+  .pub-title {
+    font-size: var(--text-heading-lg);
+    color: var(--color-text-primary);
+    line-height: var(--leading-snug);
+  }
+
+  .pub-journal {
+    font-size: var(--text-caption);
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wide);
+  }
+
+  .pub-abstract {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  .pub-footer {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    padding-top: var(--space-2);
+  }
+
+  /* Development Grid */
+  .dev-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .dev-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .dev-col-title {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .cert-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .cert-item {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    padding: var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .cert-name {
+    font-size: var(--text-body-sm);
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  .cert-issuer,
+  .cert-detail {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+  }
+
+  /* Evidence Link Box */
+  .evidence-link-box {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-8);
+    margin-top: var(--space-8);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
+  }
+
+  .ev-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .ev-tag {
+    font-size: 0.6875rem;
+    color: var(--color-accent);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .ev-title {
+    font-size: var(--text-heading-md);
+    color: var(--color-text-primary);
+  }
+
+  .ev-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-normal);
+  }
+
+  .ev-link {
+    font-size: var(--text-caption);
+    color: var(--color-accent);
+    text-decoration: none;
+    margin-top: var(--space-2);
+    display: inline-block;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .ev-link:hover {
+    text-decoration: underline;
+  }
+
+  /* Responsive Rules */
+  @media (max-width: 1024px) {
+    .about-hero-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    .capabilities-grid,
+    .dev-grid,
+    .evidence-link-box {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .pub-card {
+      padding: var(--space-6);
+    }
+  }
+</style>

@@ -1,0 +1,126 @@
+---
+const stats = [
+  {
+    num: "8+",
+    label: "Projects Delivered",
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>`
+  },
+  {
+    num: "1",
+    label: "Research Publication",
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10"/><path d="M6 10h10"/></svg>`
+  },
+  {
+    num: "4+",
+    label: "Hackathons",
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>`
+  },
+  {
+    num: "10+",
+    label: "Tools & Technologies",
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>`
+  }
+];
+---
+
+<section class="stats-capsule-section" aria-label="Quantified Credibility">
+  <div class="container">
+    <div class="stats-capsule surface-elevated">
+      <div class="stats-grid">
+        {
+          stats.map((s) => (
+            <div class="stat-cell">
+              <div class="stat-icon-wrap" set:html={s.icon} />
+              <div class="stat-info">
+                <span class="stat-number font-serif">{s.num}</span>
+                <span class="stat-label font-sans">{s.label}</span>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .stats-capsule-section {
+    padding: var(--space-4) 0 var(--space-12) 0;
+    width: 100%;
+  }
+
+  .stats-capsule {
+    background-color: var(--color-bg-surface);
+    border: 1px solid var(--color-border-medium);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6) var(--space-8);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+    align-items: center;
+    width: 100%;
+  }
+
+  .stat-cell {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    min-width: 0;
+  }
+
+  .stat-icon-wrap {
+    color: var(--color-accent-teal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    opacity: 0.85;
+  }
+
+  .stat-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .stat-number {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    line-height: 1.1;
+  }
+
+  .stat-label {
+    font-size: var(--text-caption);
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 1024px) {
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-6);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .stats-capsule {
+      padding: var(--space-5) var(--space-4);
+      border-radius: var(--radius-md);
+    }
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-4);
+    }
+    .stat-cell {
+      gap: var(--space-3);
+    }
+    .stat-label {
+      white-space: normal;
+    }
+  }
+</style>

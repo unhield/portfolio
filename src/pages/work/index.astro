@@ -1,0 +1,301 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/ui/Badge.astro';
+import TechTag from '../../components/ui/TechTag.astro';
+---
+
+<BaseLayout
+  title="Selected Work — Decision Intelligence Systems & Infrastructure"
+  description="Explore production-grade analytical engines, customer lifetime value models, data warehouse architectures, and engineering knowledge infrastructure by Raj Joshi."
+>
+  <div class="container section">
+    <div class="page-head">
+      <div class="page-eyebrow font-sans">PRODUCTION SYSTEMS &middot; CASE STUDIES</div>
+      <h1 class="page-title text-display-xl font-serif">Selected Analytical Systems</h1>
+      <p class="page-desc text-body-md font-sans">
+        In-depth technical case studies detailing data warehouse modeling, predictive machine learning pipelines, executive decision intelligence, and deterministic software knowledge graphs.
+      </p>
+    </div>
+
+    <div class="work-catalog-grid">
+      <!-- Case Study 01: Customer Growth Strategy Engine -->
+      <article class="work-catalog-card surface-elevated" aria-label="Customer Growth Strategy Engine Case Study">
+        <div class="card-glow glow-teal" aria-hidden="true"></div>
+        <div class="card-inner">
+          <div class="card-meta">
+            <Badge variant="teal">FLAGSHIP DECISION SYSTEM</Badge>
+            <span class="meta-field font-sans">Business Analytics &middot; Warehousing &middot; BI</span>
+          </div>
+
+          <h2 class="card-title text-display-lg font-serif">
+            <a href="/work/customer-growth-strategy-engine/" class="title-link">
+              Customer Growth Strategy Engine
+            </a>
+          </h2>
+
+          <p class="card-desc font-sans">
+            An enterprise-grade analytical decision platform that ingests multi-domain customer records into a PostgreSQL dimensional star schema warehouse, performs cohort retention modeling and CLTV prediction in Python, and drives resource allocation via a Power BI executive decision cockpit.
+          </p>
+
+          <div class="card-specs surface-subtle">
+            <div class="spec-col">
+              <span class="s-label font-sans">Data Engine</span>
+              <span class="s-val font-serif">PostgreSQL 3NF &amp; Star Schema</span>
+            </div>
+            <div class="spec-col">
+              <span class="s-label font-sans">Predictive Stack</span>
+              <span class="s-val font-serif">Python (Cohort &amp; CLTV Modeling)</span>
+            </div>
+            <div class="spec-col">
+              <span class="s-label font-sans">Intelligence Layer</span>
+              <span class="s-val font-serif">Power BI Strategy Suite</span>
+            </div>
+          </div>
+
+          <div class="card-tags">
+            <TechTag label="PostgreSQL" variant="teal" />
+            <TechTag label="Python" variant="teal" />
+            <TechTag label="Power BI" variant="teal" />
+            <TechTag label="SQL ETL" />
+            <TechTag label="CLTV Economics" />
+            <TechTag label="Cohort Retention" />
+          </div>
+
+          <div class="card-actions">
+            <a href="/work/customer-growth-strategy-engine/" class="view-case-study font-sans">
+              <span>Read Deep Case Study</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="/work/customer-growth-strategy-engine/" class="btn-circle btn-circle-teal" aria-label="Open Case Study">
+              &rarr;
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 02: Limoxel Platform -->
+      <article class="work-catalog-card surface-elevated" aria-label="Limoxel EKI Platform Case Study">
+        <div class="card-glow glow-copper" aria-hidden="true"></div>
+        <div class="card-inner">
+          <div class="card-meta">
+            <Badge variant="copper">ENGINEERING PLATFORM</Badge>
+            <span class="meta-field font-sans">Engineering Knowledge Infrastructure</span>
+          </div>
+
+          <h2 class="card-title text-display-lg font-serif">
+            <a href="/work/limoxel/" class="title-link">
+              Limoxel (EKI) Platform
+            </a>
+          </h2>
+
+          <p class="card-desc font-sans">
+            A high-throughput Go platform designed to solve the codebase comprehension bottleneck. Transforms massive software repositories into structured, deterministic, and verifiable knowledge graphs via multi-language AST parsing and static semantic analysis.
+          </p>
+
+          <div class="card-specs surface-subtle">
+            <div class="spec-col">
+              <span class="s-label font-sans">Core Runtime</span>
+              <span class="s-val font-serif">Go (Golang) Systems Engine</span>
+            </div>
+            <div class="spec-col">
+              <span class="s-label font-sans">Extraction</span>
+              <span class="s-val font-serif">Multi-Language AST &amp; Semantics</span>
+            </div>
+            <div class="spec-col">
+              <span class="s-label font-sans">Topology</span>
+              <span class="s-val font-serif">Deterministic Knowledge Graph</span>
+            </div>
+          </div>
+
+          <div class="card-tags">
+            <TechTag label="Go (Golang)" variant="copper" />
+            <TechTag label="Knowledge Graphs" variant="copper" />
+            <TechTag label="AST Parsing" variant="copper" />
+            <TechTag label="Static Analysis" />
+            <TechTag label="Codebase Ontology" />
+          </div>
+
+          <div class="card-actions">
+            <a href="/work/limoxel/" class="view-case-study font-sans">
+              <span>Read Infrastructure Dossier</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="/work/limoxel/" class="btn-circle" aria-label="Open Limoxel Dossier">
+              &rarr;
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-head {
+    max-width: 820px;
+    margin-bottom: var(--space-12);
+  }
+
+  .page-eyebrow {
+    font-size: 0.75rem;
+    color: var(--color-accent-teal);
+    letter-spacing: 0.08em;
+    font-weight: 600;
+  }
+
+  .page-title {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-4);
+  }
+
+  .page-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  .work-catalog-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .work-catalog-card {
+    position: relative;
+    border-radius: var(--radius-lg);
+    background-color: var(--color-bg-surface);
+    border: 1px solid var(--color-border-medium);
+    overflow: hidden;
+    transition: border-color var(--duration-fast) var(--ease-out),
+                transform var(--duration-fast) var(--ease-out);
+  }
+
+  .work-catalog-card:hover {
+    border-color: var(--color-border-strong);
+    transform: translateY(-2px);
+  }
+
+  .card-inner {
+    position: relative;
+    z-index: 2;
+    padding: var(--space-10);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+
+  .card-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+
+  .meta-field {
+    font-size: var(--text-caption);
+    color: var(--color-text-muted);
+  }
+
+  .title-link {
+    color: var(--color-text-primary);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .title-link:hover {
+    color: var(--color-accent-teal);
+  }
+
+  .card-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    font-size: var(--text-body-md);
+  }
+
+  .card-specs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    padding: var(--space-4);
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-border);
+  }
+
+  .spec-col {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .s-label {
+    font-size: 0.6875rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+  }
+
+  .s-val {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    line-height: 1.25;
+  }
+
+  .card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .view-case-study {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-body-sm);
+    color: var(--color-text-primary);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .view-case-study:hover {
+    color: var(--color-accent-teal);
+  }
+
+  .card-glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.15;
+  }
+
+  .glow-teal {
+    background: radial-gradient(circle at 90% 20%, rgba(45, 212, 191, 0.4) 0%, transparent 60%);
+  }
+
+  .glow-copper {
+    background: radial-gradient(circle at 90% 20%, rgba(226, 149, 120, 0.4) 0%, transparent 60%);
+  }
+
+  @media (max-width: 1024px) {
+    .card-inner {
+      padding: var(--space-6);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .card-specs {
+      grid-template-columns: 1fr;
+      gap: var(--space-3);
+    }
+    .card-inner {
+      padding: var(--space-5) var(--space-4);
+    }
+  }
+</style>

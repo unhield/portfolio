@@ -1,0 +1,117 @@
+---
+import '../styles/tokens.css';
+import '../styles/reset.css';
+import '../styles/typography.css';
+import '../styles/global.css';
+import '../styles/motion.css';
+
+import SideRail from '../components/navigation/SideRail.astro';
+import HeaderNav from '../components/navigation/HeaderNav.astro';
+import Footer from '../components/navigation/Footer.astro';
+import { siteConfig } from '../data/site';
+import { formatPageTitle, resolveCanonicalUrl, generatePersonSchema } from '../lib/metadata';
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article' | 'profile';
+  noIndex?: boolean;
+  structuredData?: Record<string, unknown>;
+}
+
+const {
+  title,
+  description = siteConfig.description,
+  canonicalPath = Astro.url.pathname,
+  ogImage = '/images/og/default.svg',
+  ogType = 'website',
+  noIndex = false,
+  structuredData,
+} = Astro.props;
+
+const pageTitle = formatPageTitle(title);
+const canonicalUrl = resolveCanonicalUrl(canonicalPath);
+const ogImageUrl = resolveCanonicalUrl(ogImage);
+const personSchema = generatePersonSchema();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Google Fonts: Newsreader (Editorial Serif), Plus Jakarta Sans & Inter (Body), JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Primary Metadata -->
+    <title>{pageTitle}</title>
+    <meta name="title" content={pageTitle} />
+    <meta name="description" content={description} />
+    <meta name="author" content={siteConfig.author} />
+    {noIndex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:site_name" content={siteConfig.name} />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonicalUrl} />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- JSON-LD -->
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData || personSchema)} />
+
+        <!-- Theme Initialization (prevents FOUC) -->
+    <script is:inline>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          if (stored === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <slot name="head" />
+  </head>
+  <body>
+    <a href="#main-content" class="sr-only focus:not-sr-only">Skip to main content</a>
+    
+    <div class="site-wrapper">
+      <!-- Desktop Side Rail -->
+      <SideRail currentPath={Astro.url.pathname} />
+
+      <!-- Main Canvas Frame -->
+      <div class="content-frame">
+        <HeaderNav currentPath={Astro.url.pathname} />
+        <main id="main-content">
+          <slot />
+        </main>
+        <Footer />
+      </div>
+    </div>
+  </body>
+</html>

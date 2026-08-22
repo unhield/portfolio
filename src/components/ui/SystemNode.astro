@@ -1,0 +1,103 @@
+---
+interface Props {
+  activeStep?: 'data' | 'intelligence' | 'knowledge' | 'decision' | 'all';
+  compact?: boolean;
+  class?: string;
+}
+
+const {
+  activeStep = 'all',
+  compact = false,
+  class: className = '',
+} = Astro.props;
+
+const steps = [
+  { id: 'data', label: 'DATA', index: '01' },
+  { id: 'intelligence', label: 'INTELLIGENCE', index: '02' },
+  { id: 'knowledge', label: 'KNOWLEDGE', index: '03' },
+  { id: 'decision', label: 'DECISION', index: '04' },
+];
+---
+
+<div class={`system-node-flow ${compact ? 'is-compact' : ''} ${className}`} aria-label="Analytical Pipeline">
+  {
+    steps.map((step, idx) => {
+      const isActive = activeStep === 'all' || activeStep === step.id;
+      return (
+        <div class={`node-step ${isActive ? 'active' : ''}`}>
+          <div class="node-box">
+            <span class="node-idx font-mono">{step.index}</span>
+            <span class="node-label font-mono">{step.label}</span>
+          </div>
+          {idx < steps.length - 1 && <span class="node-connector" aria-hidden="true">&rarr;</span>}
+        </div>
+      );
+    })
+  }
+</div>
+
+<style>
+  .system-node-flow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+  }
+
+  .node-step {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .node-box {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-1) var(--space-3);
+    background-color: var(--color-surface-elevated);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    transition: border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
+  }
+
+  .node-idx {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+  }
+
+  .node-label {
+    font-size: var(--text-caption);
+    font-weight: 600;
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-text-secondary);
+  }
+
+  .node-step.active .node-box {
+    border-color: var(--color-accent-border);
+    background-color: var(--color-surface-card);
+  }
+
+  .node-step.active .node-idx {
+    color: var(--color-accent);
+  }
+
+  .node-step.active .node-label {
+    color: var(--color-text-primary);
+  }
+
+  .node-connector {
+    color: var(--color-text-dim);
+    font-family: var(--font-mono);
+    font-size: var(--text-caption);
+  }
+
+  /* Compact Variant */
+  .is-compact .node-box {
+    padding: 2px 6px;
+  }
+
+  .is-compact .node-label {
+    font-size: 0.6875rem;
+  }
+</style>

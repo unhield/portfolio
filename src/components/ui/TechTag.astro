@@ -1,0 +1,60 @@
+---
+interface Props {
+  label: string;
+  variant?: 'default' | 'teal' | 'copper' | 'gold' | 'accent' | 'amber';
+  class?: string;
+}
+
+const {
+  label,
+  variant = 'default',
+  class: className = '',
+} = Astro.props;
+
+const resolvedVariant =
+  variant === 'accent' ? 'teal' :
+  variant === 'amber' ? 'copper' :
+  variant;
+---
+
+<span class={`cinematic-tag tag-${resolvedVariant} ${className}`}>
+  {label}
+</span>
+
+<style>
+  .cinematic-tag {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 3px 8px;
+    border-radius: var(--radius-xs);
+    line-height: 1.4;
+    white-space: nowrap;
+    transition: all var(--duration-fast) var(--ease-out);
+  }
+
+  .tag-default {
+    background-color: var(--color-bg-surface-subtle);
+    border: 1px solid var(--color-border-medium);
+    color: var(--color-text-secondary);
+  }
+
+  .tag-default:hover {
+    border-color: var(--color-border-strong);
+    color: var(--color-text-primary);
+  }
+
+  .tag-teal {
+    background-color: var(--color-accent-teal-subtle);
+    border: 1px solid var(--color-accent-teal-border);
+    color: var(--color-accent-teal);
+  }
+
+  .tag-copper {
+    background-color: var(--color-accent-copper-subtle);
+    border: 1px solid var(--color-accent-copper-border);
+    color: var(--color-accent-copper);
+  }
+</style>

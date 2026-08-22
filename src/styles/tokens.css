@@ -1,0 +1,167 @@
+/**
+ * Portfolio v2 — Dark Cinematic Data Editorial Design Tokens
+ * Exact tokens derived from the approved theme-v2.png creative direction.
+ */
+
+:root {
+  /* Color System — Dark Cinematic Data Palette */
+  --color-bg-base: #080A0D;              /* Deep Cinematic Obsidian Canvas */
+  --color-bg-canvas: #0D1015;            /* Main Card Canvas */
+  --color-bg-surface: #0E1218;           /* Graphite Slate Surface */
+  --color-bg-surface-elevated: #141A23;  /* Elevated Information Panel */
+  --color-bg-surface-glass: rgba(14, 18, 24, 0.85); /* Glass Floating Panel */
+  --color-bg-surface-subtle: #0A0D12;    /* Recessed Surface */
+
+  /* Light Theme Variant / Academic Paper Card */
+  --color-paper-bg: #EAE6DF;             /* Warm Sandstone Ivory Paper */
+  --color-paper-surface: #F2EFEB;        /* Paper Surface */
+  --color-paper-text: #1C1E22;           /* Deep Charcoal Text for Paper */
+  --color-paper-muted: #5C626D;          /* Muted Charcoal for Paper */
+
+  /* Accents */
+  --color-accent-teal: #2DD4BF;          /* Muted Sea-Green / Decision Accent */
+  --color-accent-teal-subtle: rgba(45, 212, 191, 0.1);
+  --color-accent-teal-border: rgba(45, 212, 191, 0.3);
+  --color-accent-teal-hover: #5EEAD4;
+
+  --color-accent-copper: #E29578;        /* Warm Champagne / Copper Accent */
+  --color-accent-copper-subtle: rgba(226, 149, 120, 0.1);
+  --color-accent-copper-border: rgba(226, 149, 120, 0.35);
+  --color-accent-copper-hover: #F4A261;
+
+  --color-accent-gold: #D4A373;          /* Topographic Contour Gold */
+  --color-accent-gold-subtle: rgba(212, 163, 115, 0.12);
+
+  /* Primary Theme Aliases */
+  --color-accent: var(--color-accent-teal);
+  --color-accent-hover: var(--color-accent-teal-hover);
+  --color-strategic-amber: var(--color-accent-copper);
+
+  /* Text & Readability Hierarchy */
+  --color-text-primary: #F5F3EB;          /* Primary Warm Ivory */
+  --color-text-secondary: #9BA3AF;        /* Balanced Reading Slate */
+  --color-text-muted: #64748B;            /* Secondary Editorial Metadata */
+  --color-text-dim: #475569;              /* Discrete Indexing / Rail Icons */
+
+  /* Borders & Glass */
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-subtle: rgba(255, 255, 255, 0.05);
+  --color-border-medium: rgba(255, 255, 255, 0.12);
+  --color-border-strong: rgba(255, 255, 255, 0.2);
+  --color-border-glass: rgba(255, 255, 255, 0.1);
+
+  /* Typography Families */
+  --font-serif: 'Newsreader', Georgia, Cambria, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-serif);
+  --font-body: var(--font-sans);
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Typographic Hierarchy Scale */
+  --text-display-2xl: clamp(2.5rem, 2rem + 2.5vw, 4.25rem);   /* 40-68px */
+  --text-display-xl: clamp(2rem, 1.75rem + 1.75vw, 3.25rem);  /* 32-52px */
+  --text-display-lg: clamp(1.625rem, 1.375rem + 1.25vw, 2.375rem); /* 26-38px */
+  --text-display-md: clamp(1.25rem, 1.125rem + 0.75vw, 1.75rem); /* 20-28px */
+  --text-heading-xl: clamp(1.15rem, 1.05rem + 0.5vw, 1.375rem); /* 18-22px */
+  --text-heading-lg: 1.25rem;                                 /* 20px */
+  --text-heading-md: 1.125rem;                                /* 18px */
+  --text-body-lg: 1.125rem;                                   /* 18px */
+  --text-body-md: 1rem;                                       /* 16px */
+  --text-body-sm: 0.875rem;                                   /* 14px */
+  --text-label: 0.8125rem;                                    /* 13px */
+  --text-caption: 0.75rem;                                    /* 12px */
+  --text-mono-sm: 0.8125rem;                                  /* 13px */
+  --text-mono-xs: 0.6875rem;                                  /* 11px */
+
+  /* Line Heights */
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;    /* 4px */
+  --space-2: 0.5rem;     /* 8px */
+  --space-3: 0.75rem;    /* 12px */
+  --space-4: 1rem;       /* 16px */
+  --space-5: 1.25rem;    /* 20px */
+  --space-6: 1.5rem;     /* 24px */
+  --space-8: 2rem;       /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+  --space-20: 5rem;      /* 80px */
+  --space-24: 6rem;      /* 96px */
+
+  /* Layout Containers */
+  --container-max: 1360px;
+  --container-inner: 1200px;
+  --container-reading: 780px;
+  --header-height: 4.5rem; /* 72px */
+  --side-rail-width: 68px;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Elevation & Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.6);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  /* Animation & Motion */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Light Theme Counterpart */
+[data-theme="light"] {
+  /* Color System — Warm Editorial Light Palette */
+  --color-bg-base: #F4F1EB;              /* Warm Editorial Canvas */
+  --color-bg-canvas: #FAF8F5;            /* Crisp Warm White Card Canvas */
+  --color-bg-surface: #FFFFFF;           /* Pure White Surface */
+  --color-bg-surface-elevated: #EDE8DF;  /* Subtle Warm Sand Surface */
+  --color-bg-surface-glass: rgba(250, 248, 245, 0.9); /* Glass Floating Panel */
+  --color-bg-surface-subtle: #E5E0D5;    /* Recessed Surface */
+
+  /* Text Hierarchy */
+  --color-text-primary: #12151B;          /* Deep Obsidian Charcoal */
+  --color-text-secondary: #4A5568;        /* Balanced Reading Charcoal */
+  --color-text-muted: #64748B;            /* Secondary Editorial Metadata */
+  --color-text-dim: #94A3B8;              /* Discrete Indexing / Rail Icons */
+
+  /* Accents */
+  --color-accent-teal: #0D9488;          /* Rich Emerald-Teal */
+  --color-accent-teal-subtle: rgba(13, 148, 136, 0.12);
+  --color-accent-teal-border: rgba(13, 148, 136, 0.35);
+  --color-accent-teal-hover: #0F766E;
+
+  --color-accent-copper: #C26343;        /* Warm Terracotta / Copper */
+  --color-accent-copper-subtle: rgba(194, 99, 67, 0.12);
+  --color-accent-copper-border: rgba(194, 99, 67, 0.35);
+  --color-accent-copper-hover: #A3482A;
+
+  --color-accent-gold: #B47C45;
+  --color-accent-gold-subtle: rgba(180, 124, 69, 0.12);
+
+  /* Borders & Glass */
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-border-subtle: rgba(0, 0, 0, 0.05);
+  --color-border-medium: rgba(0, 0, 0, 0.12);
+  --color-border-strong: rgba(0, 0, 0, 0.2);
+  --color-border-glass: rgba(0, 0, 0, 0.08);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.09);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
+}

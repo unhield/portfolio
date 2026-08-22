@@ -1,0 +1,131 @@
+---
+import Eyebrow from '../ui/Eyebrow.astro';
+import Button from '../ui/Button.astro';
+---
+
+<section class="about-preview-section section-lg" aria-label="About Raj Joshi Preview">
+  <div class="container">
+    <div class="about-preview-card surface">
+      <div class="about-preview-grid">
+        <div class="about-content">
+          <Eyebrow index="04" label="PROFILE" />
+          
+          <h2 class="about-quote text-display-md font-display">
+            &ldquo;Analytics is the discipline.<br />
+            Systems are the medium.<br />
+            <span class="text-accent">Curiosity is the constant.</span>&rdquo;
+          </h2>
+
+          <p class="about-desc text-body-md">
+            With a background in Business Analytics (MBA) and international academic immersion, I focus on building reliable analytical engines and knowledge infrastructure that turn complex, ambiguous data into strategic leverage.
+          </p>
+
+          <div class="about-cta">
+            <Button href="/about/" variant="secondary" size="md">
+              More about Raj &rarr;
+            </Button>
+          </div>
+        </div>
+
+        <div class="about-meta-column surface-inset">
+          <div class="meta-row">
+            <span class="meta-title font-mono">LOCATION</span>
+            <span class="meta-detail font-mono">Based in Gujarat, India &middot; Open to International Opportunities &amp; Relocation</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-title font-mono">ACADEMIC FOUNDATION</span>
+            <span class="meta-detail font-mono">MBA in Business Analytics (2026)</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-title font-mono">PUBLISHED RESEARCH</span>
+            <span class="meta-detail font-mono">JAAFR (ISSN: 2984-889X), 2026</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-title font-mono">SYSTEMS INFRASTRUCTURE</span>
+            <span class="meta-detail font-mono">Limoxel EKI Platform (Go)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-preview-section {
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .about-preview-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-10);
+    box-shadow: var(--shadow-md);
+  }
+
+  .about-preview-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: var(--space-10);
+    align-items: center;
+  }
+
+  .about-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+
+  .about-quote {
+    color: var(--color-text-primary);
+    line-height: var(--leading-snug);
+  }
+
+  .about-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+    max-width: 600px;
+  }
+
+  .about-cta {
+    padding-top: var(--space-2);
+  }
+
+  .about-meta-column {
+    background-color: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-xs);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .meta-row {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .meta-title {
+    font-size: 0.6875rem;
+    color: var(--color-text-dim);
+    letter-spacing: var(--tracking-wider);
+  }
+
+  .meta-detail {
+    font-size: var(--text-caption);
+    color: var(--color-text-primary);
+  }
+
+  /* Responsive Rules */
+  @media (max-width: 960px) {
+    .about-preview-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    .about-preview-card {
+      padding: var(--space-6);
+    }
+  }
+</style>

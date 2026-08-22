@@ -1,0 +1,261 @@
+/**
+ * Portfolio v2 — Global Layout & Responsive Grid System
+ */
+
+html {
+  background-color: var(--color-bg-base);
+  color: var(--color-text-primary);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  background-color: var(--color-bg-base);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+  background-image: 
+    radial-gradient(ellipse 60% 40% at 50% -10%, rgba(45, 212, 191, 0.05), transparent 70%),
+    radial-gradient(ellipse 50% 30% at 85% 30%, rgba(226, 149, 120, 0.04), transparent 60%);
+  background-repeat: no-repeat;
+}
+
+main {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+p, h1, h2, h3, h4, h5, h6, span, a, li, blockquote, code {
+  overflow-wrap: break-word;
+}
+
+::selection {
+  background-color: var(--color-accent-teal);
+  color: #080A0D;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-teal);
+  outline-offset: 3px;
+  border-radius: var(--radius-xs);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.focus\\:not-sr-only:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: var(--space-2) var(--space-4);
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  background-color: var(--color-accent-teal);
+  color: #080A0D;
+  z-index: 999;
+}
+
+/* Master Layout Framework */
+.site-wrapper {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: var(--space-4) auto var(--space-8) auto;
+  padding: 0 var(--space-4);
+  position: relative;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.content-frame {
+  flex: 1 1 0%;
+  min-width: 0;
+  background-color: var(--color-bg-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: clip;
+}
+
+@media (max-width: 1024px) {
+  .site-wrapper {
+    margin: 0 auto;
+    padding: 0;
+  }
+  .content-frame {
+    border-radius: 0;
+    border: none;
+  }
+}
+
+/* Container Utilities */
+.container {
+  width: 100%;
+  max-width: var(--container-inner);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-8);
+  padding-right: var(--space-8);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.container-reading {
+  width: 100%;
+  max-width: var(--container-reading);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding-left: var(--space-6);
+    padding-right: var(--space-6);
+  }
+}
+
+@media (max-width: 640px) {
+  .container,
+  .container-reading {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }
+}
+
+@media (max-width: 360px) {
+  .container,
+  .container-reading {
+    padding-left: var(--space-3);
+    padding-right: var(--space-3);
+  }
+}
+
+/* Section Rhythm */
+.section {
+  padding-top: var(--space-16);
+  padding-bottom: var(--space-16);
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.section-lg {
+  padding-top: var(--space-20);
+  padding-bottom: var(--space-20);
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.section-sm {
+  padding-top: var(--space-10);
+  padding-bottom: var(--space-10);
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding-top: var(--space-10);
+    padding-bottom: var(--space-10);
+  }
+  .section-lg {
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-12);
+  }
+}
+
+/* Glass Panels & Surfaces */
+.surface-glass {
+  background-color: var(--color-bg-surface-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--color-border-glass);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-glass);
+  min-width: 0;
+}
+
+.surface-elevated {
+  background-color: var(--color-bg-surface-elevated);
+  border: 1px solid var(--color-border-medium);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+
+.surface-subtle {
+  background-color: var(--color-bg-surface-subtle);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xs);
+  min-width: 0;
+}
+
+/* Paper Card for Scholarly Publication */
+.surface-paper {
+  background-color: var(--color-paper-bg);
+  color: var(--color-paper-text);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  min-width: 0;
+}
+
+/* Circular Action Button */
+.btn-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-accent-copper);
+  color: #080A0D;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform var(--duration-fast) var(--ease-out),
+              background-color var(--duration-fast) var(--ease-out);
+  flex-shrink: 0;
+}
+
+.btn-circle:hover {
+  transform: scale(1.08) translateY(-1px);
+  background-color: var(--color-accent-copper-hover);
+}
+
+.btn-circle.btn-circle-teal {
+  background-color: var(--color-accent-teal);
+}
+
+.btn-circle.btn-circle-teal:hover {
+  background-color: var(--color-accent-teal-hover);
+}

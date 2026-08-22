@@ -1,0 +1,178 @@
+---
+import Eyebrow from '../ui/Eyebrow.astro';
+import Button from '../ui/Button.astro';
+import Badge from '../ui/Badge.astro';
+import MetricCard from '../ui/MetricCard.astro';
+---
+
+<section class="research-section section-lg" aria-label="Published Academic Research">
+  <div class="container">
+    <div class="section-head">
+      <Eyebrow index="02" label="PEER-REVIEWED RESEARCH" />
+      <h2 class="section-title text-display-lg">Empirical Investigation</h2>
+      <p class="section-desc text-body-lg">
+        Bridging cognitive neuroscience and consumer decision modeling through published quantitative research.
+      </p>
+    </div>
+
+    <div class="research-card surface-elevated">
+      <div class="research-grid">
+        <!-- Main Research Content -->
+        <div class="research-main">
+          <div class="research-meta-tags">
+            <Badge variant="success" dot={true}>COMPLETED &amp; PUBLISHED</Badge>
+            <span class="pub-journal font-mono">JAAFR (ISSN: 2984-889X) &middot; 2026</span>
+          </div>
+
+          <h3 class="paper-title text-heading-xl">
+            Impact of Neuromarketing on the Success of Marketing Strategies among Consumers
+          </h3>
+
+          <p class="paper-abstract text-body-md">
+            An empirical mixed-method investigation examining how neuro-cognitive stimuli, subconscious emotional engagement, and ethical transparency affect consumer decision-making, brand trust, and strategic marketing performance across 150 respondents.
+          </p>
+
+          <div class="paper-citation-box surface-inset font-mono">
+            <span class="cite-label">CITATION //</span>
+            <span class="cite-text">
+              Raj J., &amp; Hiral P. (2026). Impact of Neuromarketing on the Success of Marketing Strategies among Consumers. <em>Journal of Advance and Future Research (JAAFR)</em>, 4(4), 920&ndash;927.
+            </span>
+          </div>
+
+          <div class="research-action">
+            <Button href="/research/neuromarketing/" variant="primary" size="md">
+              Read the research case &rarr;
+            </Button>
+          </div>
+        </div>
+
+        <!-- Empirical Stats & Dimension Column -->
+        <div class="research-stats">
+          <MetricCard
+            index="SAMPLE // 01"
+            value="N = 150"
+            label="Validated Survey Respondents"
+            context="Stratified consumer demographic dataset"
+          />
+
+          <MetricCard
+            index="SCOPE // 02"
+            value="Vol. 4 (4)"
+            label="Journal Publication"
+            context="Peer-reviewed scholarly release (April 2026)"
+          />
+
+          <MetricCard
+            index="COVERAGE // 03"
+            value="pp. 920–927"
+            label="Empirical &amp; Theoretical Scope"
+            context="ISSN: 2984-889X · ID: JAAFR2604115"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .research-section {
+    border-top: 1px solid var(--color-border-subtle);
+  }
+
+  .section-head {
+    margin-bottom: var(--space-12);
+    max-width: 760px;
+  }
+
+  .section-title {
+    margin-top: var(--space-2);
+    margin-bottom: var(--space-4);
+  }
+
+  .section-desc {
+    color: var(--color-text-secondary);
+  }
+
+  .research-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-10);
+    box-shadow: var(--shadow-md);
+  }
+
+  .research-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-10);
+    align-items: center;
+  }
+
+  .research-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+
+  .research-meta-tags {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .pub-journal {
+    font-size: var(--text-caption);
+    color: var(--color-text-muted);
+    letter-spacing: var(--tracking-wide);
+  }
+
+  .paper-title {
+    color: var(--color-text-primary);
+    line-height: var(--leading-snug);
+  }
+
+  .paper-abstract {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  .paper-citation-box {
+    padding: var(--space-4);
+    border-radius: var(--radius-xs);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    font-size: var(--text-caption);
+    line-height: 1.5;
+  }
+
+  .cite-label {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+
+  .cite-text {
+    color: var(--color-text-secondary);
+  }
+
+  .research-action {
+    padding-top: var(--space-2);
+  }
+
+  .research-stats {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  /* Responsive Rules */
+  @media (max-width: 1024px) {
+    .research-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+    .research-card {
+      padding: var(--space-6);
+    }
+  }
+</style>

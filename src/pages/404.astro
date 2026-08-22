@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Eyebrow from '../components/ui/Eyebrow.astro';
+import Button from '../components/ui/Button.astro';
+---
+
+<BaseLayout title="404 — Page Not Found" description="The requested route or resource does not exist." noIndex={true}>
+  <div class="container not-found-container">
+    <div class="not-found-card surface">
+      <Eyebrow index="404" label="ROUTE UNRESOLVED" />
+      <h1 class="not-found-title text-display-xl">Page Not Found</h1>
+      <p class="not-found-desc text-body-lg">
+        The requested URL does not match any active route or published case study in this system.
+      </p>
+
+      <div class="not-found-actions">
+        <Button href="/" variant="primary" size="md">
+          &larr; Return to Home
+        </Button>
+        <Button href="/work/" variant="secondary" size="md">
+          Explore Selected Work &rarr;
+        </Button>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .not-found-container {
+    padding-top: var(--space-20);
+    padding-bottom: var(--space-24);
+    display: flex;
+    justify-content: center;
+  }
+
+  .not-found-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-12) var(--space-10);
+    max-width: 640px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-4);
+    box-shadow: var(--shadow-md);
+  }
+
+  .not-found-title {
+    color: var(--color-text-primary);
+    margin-top: var(--space-2);
+  }
+
+  .not-found-desc {
+    color: var(--color-text-secondary);
+    line-height: var(--leading-relaxed);
+  }
+
+  .not-found-actions {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: var(--space-4);
+  }
+
+  @media (max-width: 640px) {
+    .not-found-card {
+      padding: var(--space-8) var(--space-6);
+    }
+  }
+</style>

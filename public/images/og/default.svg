@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" style="background:#090b10; font-family:'Inter', -apple-system, sans-serif;">
+  <defs>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.0" />
+    </linearGradient>
+    <radialGradient id="radialGlow" cx="70%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0.0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Grids -->
+  <rect width="1200" height="630" fill="#090b10" />
+  <rect width="1200" height="630" fill="url(#radialGlow)" />
+  <rect x="40" y="40" width="1120" height="550" rx="8" fill="#0f141e" stroke="#1f293d" stroke-width="1" />
+
+  <!-- Top Telemetry Status -->
+  <circle cx="80" cy="80" r="4" fill="#3b82f6" />
+  <text x="96" y="84" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="13" letter-spacing="2">SYSTEM_TELEMETRY // RAJ.UNIDS.COM</text>
+
+  <!-- Name & Positioning -->
+  <text x="80" y="240" fill="#f8fafc" font-size="54" font-weight="700" letter-spacing="-1">Raj Joshi</text>
+  <text x="80" y="300" fill="#3b82f6" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="500" letter-spacing="1">BUSINESS ANALYTICS · BUSINESS INTELLIGENCE · DECISION SYSTEMS · RESEARCH</text>
+
+  <!-- Summary Description -->
+  <text x="80" y="370" fill="#94a3b8" font-size="22" font-weight="400">Analytical decision systems, cohort retention economics, and engineering knowledge infrastructure.</text>
+
+  <!-- Bottom Badges / Evidence -->
+  <rect x="80" y="470" width="220" height="44" rx="4" fill="#172033" stroke="#2563eb" stroke-width="1" />
+  <text x="100" y="498" fill="#93c5fd" font-family="'JetBrains Mono', monospace" font-size="13">MBA BUSINESS ANALYTICS</text>
+
+  <rect x="320" y="470" width="230" height="44" rx="4" fill="#172033" stroke="#2563eb" stroke-width="1" />
+  <text x="340" y="498" fill="#93c5fd" font-family="'JetBrains Mono', monospace" font-size="13">JAAFR PUBLISHED (2026)</text>
+
+  <rect x="570" y="470" width="220" height="44" rx="4" fill="#172033" stroke="#2563eb" stroke-width="1" />
+  <text x="590" y="498" fill="#93c5fd" font-family="'JetBrains Mono', monospace" font-size="13">LIMOXEL KNOWLEDGE GRAPH</text>
+</svg>
