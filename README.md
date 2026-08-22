@@ -2,7 +2,7 @@
 
 The personal portfolio and technical case study repository of Raj Joshi, showcasing enterprise systems, empirical research, and decision architectures across Business Analytics, Decision Intelligence, and Engineering Knowledge Infrastructure.
 
-Live Website: [https://raj.unids.com](https://raj.unids.com)
+Live Website: [https://www.rajjoshi.dev](https://www.rajjoshi.dev)
 
 ---
 
@@ -69,7 +69,7 @@ The portfolio is built as a fast, accessible, static web application:
 │   └── workflows/
 │       └── deploy.yml        # GitHub Actions deployment pipeline
 ├── public/
-│   ├── CNAME                 # Custom domain configuration (raj.unids.com)
+│   ├── CNAME                 # Custom domain configuration (www.rajjoshi.dev)
 │   ├── favicon.svg           # Vector monogram favicon
 │   ├── images/               # Production image and SVG assets
 │   │   ├── og/               # Social Open Graph cards
@@ -142,7 +142,7 @@ npm run preview
 The platform is configured for static hosting via **GitHub Pages**:
 - Deployment is automated via GitHub Actions on pushes to the `main` branch (defined in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)).
 - Static files are compiled to the `dist/` directory with directory-based URL routing.
-- Custom domain routing for `raj.unids.com` is managed via [`public/CNAME`](public/CNAME).
+- Custom domain routing for `www.rajjoshi.dev` is managed via [`public/CNAME`](public/CNAME).
 
 ---
 

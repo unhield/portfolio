@@ -17,7 +17,7 @@
 
   <!-- Top Telemetry Status -->
   <circle cx="80" cy="80" r="4" fill="#3b82f6" />
-  <text x="96" y="84" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="13" letter-spacing="2">SYSTEM_TELEMETRY // RAJ.UNIDS.COM</text>
+  <text x="96" y="84" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="13" letter-spacing="2">SYSTEM_TELEMETRY // WWW.RAJJOSHI.DEV</text>
 
   <!-- Name & Positioning -->
   <text x="80" y="240" fill="#f8fafc" font-size="54" font-weight="700" letter-spacing="-1">Raj Joshi</text>

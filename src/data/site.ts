@@ -29,7 +29,7 @@ export const siteConfig: SiteConfig = {
   title: 'Raj Joshi — Business Analytics · Business Intelligence · Decision Systems · Research',
   positioning: 'Business Analytics · Business Intelligence · Decision Systems · Research',
   description: 'Personal portfolio and engineering case studies of Raj Joshi. Specializing in Business Analytics, Business Intelligence, Decision Systems, and Knowledge Infrastructure.',
-  url: 'https://raj.unids.com',
+  url: 'https://www.rajjoshi.dev',
   author: 'Raj Joshi',
   email: 'rajjoshi.pu@gmail.com',
   location: 'Based in Gujarat, India · Open to International Opportunities & Relocation',
