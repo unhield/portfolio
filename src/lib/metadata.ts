@@ -1,5 +1,5 @@
 /**
- * Portfolio v2 — Metadata and Structured Data Utilities
+ * Raj Joshi Portfolio — Metadata and Structured Data Utilities
  */
 
 import { siteConfig } from '../data/site';
@@ -34,7 +34,7 @@ export function generatePersonSchema() {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: siteConfig.name,
-    jobTitle: 'Business Analytics & Decision Systems',
+    jobTitle: 'Business Analytics & Business Intelligence',
     url: siteConfig.url,
     email: siteConfig.email,
     sameAs: [siteConfig.social.github, siteConfig.social.linkedin],
