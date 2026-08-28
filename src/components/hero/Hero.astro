@@ -144,17 +144,6 @@ import Button from '../ui/Button.astro';
               </svg>
             </div>
           </div>
-
-          <!-- Right Step Indicator Strip -->
-          <div class="core-step-indicator font-sans">
-            <span class="step-num font-mono">03</span>
-            <span class="step-lbl">Core<br />Principles</span>
-            <div class="step-dots" aria-hidden="true">
-              <span class="dot active"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -356,48 +345,6 @@ import Button from '../ui/Button.astro';
     transform: rotate(-90deg);
   }
 
-  /* Step Indicator */
-  .core-step-indicator {
-    position: absolute;
-    right: -10px;
-    top: 38%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
-  }
-
-  .step-num {
-    font-size: 0.75rem;
-    color: var(--color-text-muted);
-  }
-
-  .step-lbl {
-    font-size: 0.625rem;
-    color: var(--color-text-dim);
-    text-align: center;
-    line-height: 1.1;
-  }
-
-  .step-dots {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    margin-top: 4px;
-  }
-
-  .step-dots .dot {
-    width: 3px;
-    height: 3px;
-    border-radius: var(--radius-full);
-    background-color: var(--color-text-dim);
-  }
-
-  .step-dots .dot.active {
-    background-color: var(--color-accent-copper);
-    box-shadow: 0 0 6px var(--color-accent-copper);
-  }
-
   @media (max-width: 1024px) {
     .hero-grid {
       grid-template-columns: 1fr;
@@ -419,6 +366,5 @@ import Button from '../ui/Button.astro';
     .panel-insight { top: 2%; left: 0%; }
     .panel-analysis { top: 28%; right: 0%; }
     .panel-impact { bottom: 2%; right: 15%; }
-    .core-step-indicator { display: none; }
   }
 </style>
