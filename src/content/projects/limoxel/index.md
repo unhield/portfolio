@@ -1,7 +1,7 @@
 ---
 title: "Limoxel — Engineering Knowledge Infrastructure (EKI)"
-description: "High-performance systems and code intelligence engine analyzing source code structure, dependencies, and semantic knowledge graphs using Go and Tree-sitter."
-category: "Systems & Software Intelligence"
+description: "An open-source Engineering Knowledge Infrastructure platform that transforms software repositories into structured, deterministic, and verifiable engineering knowledge for developers and AI systems."
+category: "Engineering Knowledge Infrastructure"
 status: "Active Architecture"
 technologies:
   - "Go"

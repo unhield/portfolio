@@ -1,5 +1,5 @@
 /**
- * Portfolio v2 — Central Site Identity Configuration
+ * Raj Joshi Portfolio — Central Site Identity Configuration
  */
 
 export interface NavItem {
@@ -28,7 +28,7 @@ export const siteConfig: SiteConfig = {
   name: 'Raj Joshi',
   title: 'Raj Joshi — Business Analytics · Business Intelligence · Decision Systems · Research',
   positioning: 'Business Analytics · Business Intelligence · Decision Systems · Research',
-  description: 'Personal portfolio and engineering case studies of Raj Joshi. Specializing in Business Analytics, Business Intelligence, Decision Systems, and Knowledge Infrastructure.',
+  description: 'Professional portfolio and analytical case studies of Raj Joshi. Specializing in Business Analytics, Business Intelligence, Decision Systems, and Empirical Consumer Research.',
   url: 'https://www.rajjoshi.dev',
   author: 'Raj Joshi',
   email: 'rajjoshi.pu@gmail.com',
