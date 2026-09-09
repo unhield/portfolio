@@ -17,6 +17,9 @@ export function formatPageTitle(pageTitle?: string): string {
   if (!pageTitle) {
     return siteConfig.title;
   }
+  if (pageTitle.includes('|') || pageTitle.endsWith(siteConfig.name)) {
+    return pageTitle;
+  }
   return `${pageTitle} — ${siteConfig.name}`;
 }
 
